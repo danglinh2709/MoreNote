@@ -1,0 +1,60 @@
+{
+  "users": [
+    { "id": 1, "email": "tranvanB@gmail.com", "password": "123456" },
+    { "id": 2, "email": "dangvanA@gmail.com", "password": "123465" },
+    { "id": 3, "email": "nguyenvanquyen@gmail.com", "password": "123546" },
+    { "id": 4, "email": "hoangtiendong@gmai.com", "password": "124536" }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "title": "Note đầu tiên",
+      "content": "Nội dung ghi chú",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Note thứ hai",
+      "content": "Nội dung ghi chú thứ hai",
+      "userId": 2
+    },
+    {
+      "id": 3,
+      "title": "Note thứ ba",
+      "content": "Nội dung ghi chú thứ ba",
+      "userId": 3
+    },
+    {
+      "id": 4,
+      "title": "Note thứ tư",
+      "content": "Nội dung ghi chú thứ tư",
+      "userId": 4
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Hoàn thành project",
+      "status": false,
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Học React",
+      "status": true,
+      "userId": 2
+    },
+    {
+      "id": 3,
+      "title": "Đi tập gym",
+      "status": false,
+      "userId": 3
+    },
+    {
+      "id": 4,
+      "title": "Đọc sách",
+      "status": true,
+      "userId": 4
+    }
+  ]
+}

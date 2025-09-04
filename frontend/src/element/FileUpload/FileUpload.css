@@ -1,0 +1,23 @@
+.file-upload {
+  margin-top: 20px;
+}
+
+.file-upload input[type="file"] {
+  display: none;
+}
+
+.custom-file-upload {
+  display: inline-block;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background 0.2s ease;
+  margin-left: 10px;
+}
+
+.custom-file-upload:hover {
+  background-color: #f5b766;
+}

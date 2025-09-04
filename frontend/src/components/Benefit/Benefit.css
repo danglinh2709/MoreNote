@@ -1,0 +1,148 @@
+.intro-content {
+  position: relative;
+  display: flex;
+  padding-top: 100px;
+  background: linear-gradient(
+    203deg,
+    rgba(191, 249, 255, 1) 0%,
+    rgb(233, 248, 251) 33%,
+    rgb(237, 246, 250) 38%,
+    rgb(253, 254, 254) 80%,
+    rgb(237, 247, 252) 100%
+  );
+}
+.general-assessment {
+  font-size: 1.5rem;
+  max-width: 600px;
+  margin: 0 200px;
+  font-weight: bold;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.general-number {
+  font-weight: bold;
+}
+.general-download {
+  font-weight: bold;
+  margin-left: 100px;
+  max-width: 200px;
+  padding-bottom: 30px;
+}
+.intro-generalcontent {
+  max-width: 700px;
+  position: absolute;
+  top: 135%;
+  right: 50px;
+  z-index: 1000;
+  color: gray;
+}
+.benefit-bonus img {
+  margin: 65px 10px;
+  border-radius: 10px;
+  box-shadow: 15px 15px 5px black;
+}
+
+.benefit-bonus-container {
+  display: flex;
+}
+.benefit-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 300px;
+}
+
+.benefit-tipone {
+  display: flex;
+  gap: 30px;
+}
+.benefit i {
+  padding: 10px;
+  font-size: 2.5rem;
+  color: rgb(2, 48, 123);
+}
+.title {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: rgb(8, 8, 8);
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+.description {
+  margin: 20px;
+  font-size: 1.1rem;
+  font-family: "Times New Roman", Times, serif;
+  color: rgb(16, 16, 16);
+}
+.benefit-btn {
+  background: linear-gradient(
+    244deg,
+    rgb(112, 220, 233) 0%,
+    rgb(191, 225, 235) 18%,
+    rgb(163, 219, 229) 49%,
+    rgb(213, 238, 247) 75%,
+    rgb(122, 201, 241) 100%
+  );
+  border-radius: 20px;
+  border: none;
+  padding: 10px 50px;
+  color: rgb(7, 1, 19);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: -10px 650px 30px;
+}
+.benefit-btn:hover {
+  background-color: rgb(2, 21, 52);
+  transform: translateY(-3px);
+  cursor: pointer;
+  box-shadow: 5px 7px 0px black;
+}
+.benefit-bonus {
+  display: flex;
+  flex-direction: column;
+  margin: 100px;
+}
+.benefit-bonus-title {
+  font-size: 3rem;
+  max-width: 700px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.benefit-bonus-title span {
+  font-style: italic;
+  color: #11074e;
+  font-size: 4rem;
+}
+
+.title-bonus {
+  font-size: 2.5rem;
+  color: rgb(101, 39, 62);
+}
+.description-bonus {
+  font-size: 1.1rem;
+  line-height: 1.3;
+  color: rgb(6, 6, 6);
+  font-family: "Times New Roman", Times, serif;
+  padding: 15px;
+  max-width: 350px;
+}
+
+.benefit-bonus button {
+  background-color: #25854a;
+  border-radius: 5px;
+  padding: 10px 20px;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  max-width: 200px;
+  margin-left: 220px;
+  margin-top: 20px;
+}
+.benefit-bonus button:hover {
+  background-color: rgb(122, 109, 219);
+  transform: translateY(-3px);
+  cursor: pointer;
+  box-shadow: 5px 7px 0px black;
+}
+hr {
+  background-color: rgb(160, 157, 165);
+  margin: 0 200px;
+}

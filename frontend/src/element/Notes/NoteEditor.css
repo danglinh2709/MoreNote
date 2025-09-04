@@ -1,0 +1,54 @@
+.note-editor {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.note-title {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+  font-size: 4px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.note-editor-quill {
+  height: 150px;
+  margin-bottom: 10px;
+}
+
+.todo-header {
+  margin: 50px 20px 10px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.btn {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  padding: 3px 20px;
+  margin-top: 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #e0e0e0;
+}
+
+.save-btn {
+  background: #4caf50;
+  color: white;
+  margin-left: 10px;
+}
+
+.save-btn:hover {
+  background: #45a049;
+}
+
+.allbtn {
+  display: flex;
+}

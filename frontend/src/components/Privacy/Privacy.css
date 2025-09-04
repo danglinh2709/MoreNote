@@ -1,0 +1,49 @@
+.privacy {
+  display: flex;
+  flex-direction: column;
+  margin: 80px 120px;
+  /* background-color: rgb(4, 24, 45); */
+}
+.privacy h2 {
+  font-size: 3rem;
+  max-width: 700px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.privacy p {
+  font-size: 1rem;
+  color: rgb(2, 2, 2);
+  max-width: 700px;
+  margin: 5px;
+}
+.privacy-bonus {
+  display: flex;
+  margin: 50px;
+}
+.bonus {
+  background: linear-gradient(
+    45deg,
+    rgba(235, 252, 255, 1) 0%,
+    rgb(207, 247, 252) 14%,
+    rgba(223, 242, 247, 1) 33%,
+    rgba(228, 239, 247, 1) 64%,
+    rgb(218, 246, 255) 80%
+  );
+  box-shadow: 0 8px 10px rgba(25, 6, 135, 0.1);
+  border-radius: 10px;
+  margin: 20px;
+  padding: 20px;
+  height: 300px;
+  width: 1000px;
+  /* text-align: center; */
+}
+
+.bonus i {
+  font-size: 2rem;
+  color: rgb(7, 46, 143);
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+.privacy-title {
+  font-weight: bold;
+}
