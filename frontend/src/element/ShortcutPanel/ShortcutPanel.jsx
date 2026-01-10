@@ -1,43 +1,70 @@
 import React, { useState } from "react";
 import "./ShortcutPanel.css";
 
-function ShortcutPanel({ items }) {
+function NoteEditor({ note }) {
+  return (
+    <div className="note-editor">
+      <input
+        type="text"
+        className="note-title"
+        placeholder="Untitled"
+        defaultValue={note.title}
+      />
+      <textarea
+        className="note-content"
+        placeholder="Start writing..."
+        defaultValue={note.content}
+      />
+    </div>
+  );
+}
+
+function ShortcutPanel() {
   const [selectedNote, setSelectedNote] = useState(null);
+  const [showEditor, setShowEditor] = useState(false);
+
+  const handleCreateNew = () => {
+    setSelectedNote({ id: Date.now(), title: "", content: "" });
+    setShowEditor(true);
+  };
+
+  const handleClose = () => {
+    setShowEditor(false);
+    setTimeout(() => setSelectedNote(null), 300);
+  };
 
   return (
-    <div className="shortcut-wrapper">
-      {/* Panel trái giữ nguyên */}
+    <>
+      {/* Luôn hiển thị cột sidebar trái */}
       <div className="shortcut-left">
         <p className="title">Add your first shortcut</p>
         <p className="description">
-          Keep your favorite notes and important tasks here for quicker access.
+          Click the ... icon on a note, notebook, stack or tag to add it here.
         </p>
-
-        <p className="recent">Recent note</p>
-        <div className="notes-list">
-          {items.map((note, index) => (
-            <div
-              key={index}
-              className={`note-item ${selectedNote === note ? "active" : ""}`}
-              onClick={() => setSelectedNote(note)}
-            >
-              {note}
-            </div>
-          ))}
-        </div>
+        <p className="title recent">Recent notes</p>
+        <button className="create-btn" onClick={handleCreateNew}>
+          + Tạo mới
+        </button>
       </div>
 
-      {/* Panel chi tiết (chỉ hiển thị khi click) */}
-      {/* {selectedNote && (
-        <div className="shortcut-detail">
-          <h3>{selectedNote}</h3>
-          <p>
-            This is the detailed content of <b>{selectedNote}</b>. You can edit,
-            add notes, or format it like Evernote.
-          </p>
+      {/* Khi tạo mới, hiển thị overlay và cột NoteEditor nối liền */}
+      {selectedNote && (
+        <div
+          className={`overlay ${showEditor ? "show" : ""}`}
+          onClick={handleClose}
+        >
+          <div
+            className={`shortcut-wrapper ${showEditor ? "show" : ""}`}
+            onClick={(e) => e.stopPropagation()} // tránh click wrapper bị đóng
+          >
+            {/* cột phải NoteEditor */}
+            <div className={`shortcut-right ${showEditor ? "show" : ""}`}>
+              <NoteEditor note={selectedNote} />
+            </div>
+          </div>
         </div>
-      )} */}
-    </div>
+      )}
+    </>
   );
 }
 

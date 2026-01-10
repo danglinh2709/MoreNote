@@ -1,7 +1,7 @@
 import "./NoteList.css";
 
-function NoteList({ notes, onDelete }) {
-  if (!notes.length) {
+function NoteList({ notes = [], onDeleteNote }) {
+  if (notes.length === 0) {
     return <p className="empty-message">Chưa có ghi chú nào.</p>;
   }
 
@@ -10,13 +10,35 @@ function NoteList({ notes, onDelete }) {
       <h2>Danh sách ghi chú</h2>
       <ul>
         {notes.map((note) => (
-          <li key={note.id || note.title}>
+          <li key={note.id} className="note-item">
             <div>
-              <strong>{note.title}</strong>
-              <p>{note.contentHtml.slice(0, 100)}...</p>
+              <strong>{note.title || "Untitled"}</strong>
+              <p
+                dangerouslySetInnerHTML={{
+                  __html: note.contentHtml.slice(0, 100) + "...",
+                }}
+              />
               <small>{new Date(note.createdAt).toLocaleString("vi-VN")}</small>
+
+              {/* Hiển thị todo */}
+              {note.todos?.length > 0 && (
+                <ul className="note-todos">
+                  {note.todos.map((todo, i) => (
+                    <li
+                      key={i}
+                      style={{
+                        textDecoration: todo.isCompleted
+                          ? "line-through"
+                          : "none",
+                      }}
+                    >
+                      {todo.title || "Untitled task"}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
-            {onDelete && <button onClick={() => onDelete(note.id)}>Xóa</button>}
+            <button onClick={() => onDeleteNote(note.id)}>Xóa</button>
           </li>
         ))}
       </ul>

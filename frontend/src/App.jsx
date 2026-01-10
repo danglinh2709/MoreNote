@@ -20,6 +20,7 @@ import CompanyPage from "./pages/CompanyPage/CompanyPage.jsx";
 import Dashboard from "./pages/Dashboard/Dashboard.jsx";
 import Sidebar from "./element/Notebooks/Sidebar.jsx";
 import NoteList from "./element/Notes/NoteList.jsx";
+
 function HomePage() {
   return (
     <>

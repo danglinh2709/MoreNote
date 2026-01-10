@@ -5,9 +5,10 @@ import {
   AiOutlineFile,
   AiOutlineCalendar,
   AiOutlineTag,
+  AiFillFile,
 } from "react-icons/ai";
 import { BiBookmark } from "react-icons/bi";
-import { MdTask, MdShare } from "react-icons/md";
+import { MdTask, MdShare, MdMoreHoriz } from "react-icons/md";
 
 import ShortcutPanel from "../ShortcutPanel/ShortcutPanel";
 
@@ -16,45 +17,17 @@ function Sidebar({ selected, onSelect }) {
 
   const notebooks = [
     { name: "Home", icon: <AiFillHome /> },
-    {
-      name: "Shortcuts",
-      icon: <BiBookmark />,
-      items: ["Add your first shortcut", "Recent note"],
-    },
-    {
-      name: "Notes",
-      icon: <AiOutlineFile />,
-      items: ["Meeting notes", "Project A plan", "Untitled"],
-    },
-    { name: "Task", icon: <MdTask />, items: ["Task 1", "Task 2", "Task 3"] },
-    {
-      name: "File",
-      icon: <AiOutlineFile />,
-      items: ["File 1", "File 2", "File 3"],
-    },
-    {
-      name: "Calendar",
-      icon: <AiOutlineCalendar />,
-      items: ["Event 1", "Event 2"],
-    },
-    {
-      name: "Templates",
-      icon: <AiOutlineFile />,
-      items: ["Template A", "Template B"],
-    },
-    {
-      name: "Notebooks",
-      icon: <BiBookmark />,
-      items: ["Notebook 1", "Notebook 2"],
-    },
-    { name: "Tags", icon: <AiOutlineTag />, items: ["Tag1", "Tag2", "Tag3"] },
-    {
-      name: "Share with me",
-      icon: <MdShare />,
-      items: ["Shared note 1", "Shared note 2"],
-    },
-    { name: "Space", icon: <BiBookmark />, items: ["Space 1", "Space 2"] },
-    { name: "More", icon: <AiOutlineFile />, items: ["Option 1", "Option 2"] },
+    { name: "Shortcuts", icon: <BiBookmark /> },
+    { name: "Notes", icon: <AiOutlineFile /> },
+    { name: "Task", icon: <MdTask /> },
+    { name: "File", icon: <AiFillFile /> },
+    { name: "Calendar", icon: <AiOutlineCalendar /> },
+    { name: "Template", icon: <BiBookmark /> },
+    { name: "Notebooks", icon: <BiBookmark /> },
+    { name: "Tags", icon: <AiOutlineTag /> },
+    { name: "Share with me", icon: <MdShare /> },
+    { name: "Space", icon: <BiBookmark /> },
+    { name: "More", icon: <MdMoreHoriz /> },
   ];
 
   const handleSelect = (name) => {
@@ -74,16 +47,8 @@ function Sidebar({ selected, onSelect }) {
             <span className="label">{nb.name}</span>
           </div>
 
-          {/* Render panel ngay dưới từng item */}
           {visiblePanel === nb.name && nb.name === "Shortcuts" && (
             <ShortcutPanel items={["Untitled", "Untitled"]} />
-          )}
-
-          {visiblePanel === nb.name && nb.name === "Notes" && (
-            <NotesPanel visible={true} items={nb.items} />
-          )}
-          {visiblePanel === nb.name && nb.name === "Task" && (
-            <TaskPanel visible={true} items={nb.items} />
           )}
         </React.Fragment>
       ))}

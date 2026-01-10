@@ -8,9 +8,10 @@ function App() {
   const handleSaveNote = (note) => {
     const newNote = {
       ...note,
-      id: Date.now(), // id duy nhất
+      id: Date.now(),
+      createdAt: new Date().toISOString(),
     };
-    setNotes([newNote, ...notes]); // thêm note mới lên đầu danh sách
+    setNotes([newNote, ...notes]);
   };
 
   const handleDeleteNote = (id) => {
