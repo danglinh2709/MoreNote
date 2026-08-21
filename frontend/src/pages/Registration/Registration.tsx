@@ -30,7 +30,8 @@ const Registration: React.FC = () => {
     }
 
     try {
-      const data = await authService.register({ email, password });
+      const username = email.split('@')[0];
+      const data = await authService.register({ username, email, password });
 
       if (data.success) {
         alert("Đăng ký thành công!");
@@ -59,7 +60,7 @@ const Registration: React.FC = () => {
           className="w-full max-w-sm mx-auto space-y-12"
         >
           <Link to={ROUTES.HOME} className="inline-block">
-            <img src="/imglist/MoreNOTE (2).png" alt="MoreNote Logo" className="h-10 w-auto" />
+            <img src="/imglist/MoreNOTE (2).png" alt="MoreNote Logo" className="h-14 w-auto object-contain" />
           </Link>
 
           <div className="space-y-4">

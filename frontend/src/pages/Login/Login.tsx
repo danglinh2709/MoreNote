@@ -59,7 +59,7 @@ const Login: React.FC = () => {
           className="w-full max-w-sm mx-auto space-y-12"
         >
           <Link to={ROUTES.HOME} className="inline-block">
-            <img src="/imglist/MoreNOTE (2).png" alt="MoreNote Logo" className="h-10 w-auto" />
+            <img src="/imglist/MoreNOTE (2).png" alt="MoreNote Logo" className="h-14 w-auto object-contain" />
           </Link>
 
           <div className="space-y-4">
@@ -155,7 +155,7 @@ const Login: React.FC = () => {
         </div>
 
         {/* Grid Floor */}
-        <div className="absolute bottom-0 inset-x-0 h-1/2 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:linear-gradient(to_top,#000,transparent)] pointer-events-none style={{ transform: 'perspective(1000px) rotateX(60deg)' }}></div>
+        <div className="absolute bottom-0 inset-x-0 h-1/2 bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:linear-gradient(to_top,#000,transparent)] pointer-events-none" style={{ transform: 'perspective(1000px) rotateX(60deg)' }}></div>
       </div>
     </section>
   );
