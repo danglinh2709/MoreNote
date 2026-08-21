@@ -1,0 +1,25 @@
+export const ROUTES = {
+  HOME: "/",
+  WHY: "/why",
+  EXPLORE: "/explore",
+  PLAN: "/plan",
+  COMPANY: "/company",
+  REGISTRATION: "/registration",
+  LOGIN: "/login",
+  /** Legacy alias → redirect to home */
+  DASHBOARD: "/dashboard",
+  DASHBOARD_HOME: "/dashboard/home",
+  DASHBOARD_NOTES: "/dashboard/notes",
+  DASHBOARD_NOTES_TRASH: "/dashboard/notes/trash",
+  NOTEBOOK_NOTES: (id: number) => `/dashboard/notes/notebook/${id}`,
+  TAG_NOTES: (id: number) => `/dashboard/notes/tag/${id}`,
+  DASHBOARD_TASKS: "/dashboard/tasks",
+  DASHBOARD_FILES: "/dashboard/files",
+  DASHBOARD_CALENDAR: "/dashboard/calendar",
+  DASHBOARD_TEMPLATES: "/dashboard/templates",
+  DASHBOARD_SHARED: "/dashboard/shared",
+  DASHBOARD_SPACES: "/dashboard/spaces",
+  DASHBOARD_MORE: "/dashboard/more",
+  /** Config-driven external / in-app gallery */
+  TEMPLATE_GALLERY: import.meta.env.VITE_TEMPLATE_GALLERY_URL || "/explore",
+};

@@ -1,0 +1,90 @@
+import React from "react";
+import { Routes, Route, Navigate } from "react-router-dom";
+import { ROUTES } from "@/constants/routes";
+
+import ProtectedRoute from "@/components/auth/ProtectedRoute";
+
+import Header from "@/components/layout/Header/Header";
+import Footer from "@/components/layout/Footer/Footer";
+import Introduction from "@/components/features/landing/Introduction/Introduction";
+import Benefit from "@/components/features/landing/Benefit/Benefit";
+import IntroFeature from "@/components/features/landing/IntroFeature/IntroFeature";
+import Customer from "@/components/features/landing/Customer/Customer";
+import Privacy from "@/components/features/landing/Privacy/Privacy";
+import IntroADD from "@/components/features/landing/IntroADD/IntroADD";
+
+import Registration from "@/pages/Registration/Registration";
+import Login from "@/pages/Login/Login";
+import WhyPage from "@/pages/WhyPage/WhyPage";
+import ExplorePage from "@/pages/ExplorePage/ExplorePage";
+import PlanPage from "@/pages/PlanPage/PlanPage";
+import CompanyPage from "@/pages/CompanyPage/CompanyPage";
+import DashboardLayout from "@/pages/Dashboard/DashboardLayout";
+import HomeView from "@/pages/Dashboard/views/HomeView";
+import NotesShell from "@/pages/Dashboard/NotesShell";
+import NotesWorkspace from "@/pages/Dashboard/views/NotesWorkspace";
+import TasksRouteView from "@/pages/Dashboard/views/TasksRouteView";
+import FilesRouteView from "@/pages/Dashboard/views/FilesRouteView";
+import CalendarRouteView from "@/pages/Dashboard/views/CalendarRouteView";
+import TemplatesView from "@/pages/Dashboard/views/TemplatesView";
+import PlaceholderView from "@/pages/Dashboard/views/PlaceholderView";
+
+const HomePage: React.FC = () => {
+  return (
+    <>
+      <Header />
+      <main>
+        <Introduction />
+        <Benefit />
+        <Privacy />
+        <IntroFeature />
+        <Customer />
+        <IntroADD />
+      </main>
+      <Footer />
+    </>
+  );
+};
+
+const AppRouter: React.FC = () => {
+  return (
+    <Routes>
+      <Route path={ROUTES.HOME} element={<HomePage />} />
+      <Route path={ROUTES.WHY} element={<WhyPage />} />
+      <Route path={ROUTES.EXPLORE} element={<ExplorePage />} />
+      <Route path={ROUTES.PLAN} element={<PlanPage />} />
+      <Route path={ROUTES.COMPANY} element={<CompanyPage />} />
+      <Route path={ROUTES.REGISTRATION} element={<Registration />} />
+      <Route path={ROUTES.LOGIN} element={<Login />} />
+
+      <Route
+        path={ROUTES.DASHBOARD}
+        element={
+          <ProtectedRoute>
+            <DashboardLayout />
+          </ProtectedRoute>
+        }
+      >
+        <Route index element={<Navigate to="home" replace />} />
+        <Route path="home" element={<HomeView />} />
+        <Route path="notes" element={<NotesShell />}>
+          <Route index element={<NotesWorkspace />} />
+          <Route path="trash" element={<NotesWorkspace />} />
+          <Route path="notebook/:notebookId" element={<NotesWorkspace />} />
+          <Route path="tag/:tagId" element={<NotesWorkspace />} />
+        </Route>
+        <Route path="tasks" element={<TasksRouteView />} />
+        <Route path="files" element={<FilesRouteView />} />
+        <Route path="calendar" element={<CalendarRouteView />} />
+        <Route path="templates" element={<TemplatesView />} />
+        <Route path="shared" element={<PlaceholderView title="Shared with me" />} />
+        <Route path="spaces" element={<PlaceholderView title="Spaces" />} />
+        <Route path="more" element={<PlaceholderView title="More" />} />
+      </Route>
+
+      <Route path="*" element={<Navigate to={ROUTES.HOME} replace />} />
+    </Routes>
+  );
+};
+
+export default AppRouter;

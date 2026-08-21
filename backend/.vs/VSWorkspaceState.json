@@ -1,8 +1,12 @@
 {
   "ExpandedNodes": [
     "",
-    "\\Controllers"
+    "\\Controllers",
+    "\\Data",
+    "\\DTOs",
+    "\\Models",
+    "\\Services"
   ],
-  "SelectedNode": "\\Controllers\\NotesController.cs",
+  "SelectedNode": "\\TodoListAPI.sln",
   "PreviewInSolutionExplorer": false
 }

@@ -5,6 +5,8 @@ using Microsoft.IdentityModel.Tokens;
 using Microsoft.AspNetCore.Authentication.JwtBearer; 
 using System.Text;
 
+using Microsoft.OpenApi.Models;
+
 namespace TodoListAPI
 {
     public class Program
@@ -13,12 +15,18 @@ namespace TodoListAPI
         {
             var builder = WebApplication.CreateBuilder(args);
 
+            builder.WebHost.ConfigureKestrel(o =>
+            {
+                o.Limits.MaxRequestBodySize = 52_428_800; // 50 MB attachments
+            });
+
             // Add services to the container.
             builder.Services.AddControllersWithViews();
 
             // DB
             builder.Services.AddDbContext<AppDbContext>(options =>
-                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
+                       .ConfigureWarnings(w => w.Ignore(Microsoft.EntityFrameworkCore.Diagnostics.RelationalEventId.PendingModelChangesWarning)));
 
             // JWT
             builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
@@ -40,7 +48,7 @@ namespace TodoListAPI
     });
 
 
-            // CORS (cho phép frontend React call API)
+            // CORS (allow frontend React call API)
             builder.Services.AddCors(options =>
             {
                 options.AddPolicy("AllowAll",
@@ -51,7 +59,35 @@ namespace TodoListAPI
 
             builder.Services.AddScoped<JwtService>();
             builder.Services.AddEndpointsApiExplorer();
-            builder.Services.AddSwaggerGen();
+            builder.Services.AddSwaggerGen(c =>
+            {
+                c.SwaggerDoc("v1", new OpenApiInfo { Title = "MoreNote API", Version = "v1" });
+
+                // Thêm cấu hình JWT vào Swagger
+                c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+                {
+                    Description = "JWT Authorization header using the Bearer scheme. Example: \"Authorization: Bearer {token}\"",
+                    Name = "Authorization",
+                    In = ParameterLocation.Header,
+                    Type = SecuritySchemeType.ApiKey,
+                    Scheme = "Bearer"
+                });
+
+                c.AddSecurityRequirement(new OpenApiSecurityRequirement
+                {
+                    {
+                        new OpenApiSecurityScheme
+                        {
+                            Reference = new OpenApiReference
+                            {
+                                Type = ReferenceType.SecurityScheme,
+                                Id = "Bearer"
+                            }
+                        },
+                        new string[] {}
+                    }
+                });
+            });
 
             var app = builder.Build();
 
@@ -71,6 +107,10 @@ namespace TodoListAPI
             app.UseAuthentication();
             app.UseAuthorization();
 
+            var uploadsDir = Path.Combine(app.Environment.ContentRootPath, "uploads");
+            Directory.CreateDirectory(uploadsDir);
+
+            app.MapControllers();
             app.MapControllerRoute(
                 name: "default",
                 pattern: "{controller=Home}/{action=Index}/{id?}");
