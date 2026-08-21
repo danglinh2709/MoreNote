@@ -30,6 +30,12 @@ export const soTayTrucTuyen: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: "Đồng bộ hóa mọi thiết bị", description: "Bắt đầu viết trên Mac, tiếp tục trên iPad, và hoàn thiện trên iPhone khi đang đi tàu điện.", iconClass: "fa-solid fa-cloud-arrow-up", colSpan: 2, imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800" },
+    { title: "Viết tay mượt mà", description: "Độ trễ bằng 0 khi dùng Apple Pencil.", iconClass: "fa-solid fa-pen-nib", colSpan: 1 },
+    { title: "Chống tì tay", description: "Công nghệ Palm Rejection thông minh.", iconClass: "fa-solid fa-hand", colSpan: 1 },
+    { title: "Bảo mật tuyệt đối", description: "Mã hóa AES-256 kết hợp mở khóa bằng FaceID.", iconClass: "fa-solid fa-shield-halved", colSpan: 2, imageUrl: "https://images.unsplash.com/photo-1554200876-041cb304c86d?auto=format&fit=crop&q=80&w=800" }
+  ],
   testimonial: {
     quote: "Từ khi dùng sổ tay trực tuyến của MoreNote trên iPad, tôi không còn phải xách một chiếc balo nặng trĩu đựng 4-5 cuốn sổ vật lý đến trường nữa. Mọi thứ nhẹ bẫng và gọn gàng.",
     author: "Gia Bảo",

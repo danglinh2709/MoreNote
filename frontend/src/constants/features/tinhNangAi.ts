@@ -37,6 +37,17 @@ export const tinhNangAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: "10x", label: "Tăng tốc độ viết" },
+    { value: "50+", label: "Ngôn ngữ hỗ trợ" },
+    { value: "2s", label: "Thời gian phản hồi" },
+    { value: "99%", label: "Độ chính xác ngữ pháp" }
+  ],
+  howItWorks: [
+    { step: "01", title: "Ra lệnh", description: "Bôi đen đoạn văn hoặc gõ phím '/' và yêu cầu AI làm bất cứ điều gì bạn muốn.", iconClass: "fa-solid fa-keyboard" },
+    { step: "02", title: "AI Xử lý", description: "Mô hình ngôn ngữ lớn (LLM) phân tích ngữ cảnh và sáng tạo nội dung trong 2 giây.", iconClass: "fa-solid fa-microchip" },
+    { step: "03", title: "Hoàn thiện", description: "Chèn ngay kết quả vào bài viết, yêu cầu viết lại, hoặc lưu thành một ghi chú mới.", iconClass: "fa-solid fa-check-double" }
+  ],
   testimonial: {
     quote: "Tính năng Chat with Docs thực sự là một phép màu. Thay vì phải dùng thanh tìm kiếm và đọc lại cả trăm trang tài liệu cũ, tôi chỉ việc hỏi AI. Tiết kiệm cho tôi ít nhất 2 giờ mỗi ngày.",
     author: "Phạm Quốc Bảo",

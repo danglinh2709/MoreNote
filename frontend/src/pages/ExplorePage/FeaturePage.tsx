@@ -169,6 +169,106 @@ const FeaturePage: React.FC = () => {
           </section>
         )}
 
+        {/* Metrics Section */}
+        {content?.metrics && content.metrics.length > 0 && (
+          <section className="py-16 bg-white border-t border-gray-100">
+            <div className="container mx-auto px-4 max-w-5xl">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-gray-100">
+                {content.metrics.map((m, idx) => (
+                  <div key={idx} className="text-center px-4">
+                    <div className={`text-4xl md:text-5xl font-black mb-2 ${colorClass.split(" ")[1]}`}>{m.value}</div>
+                    <div className="text-gray-500 font-medium">{m.label}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* How It Works Section */}
+        {content?.howItWorks && content.howItWorks.length > 0 && (
+          <section className="py-24 bg-stone-50 border-t border-gray-100">
+            <div className="container mx-auto px-4 max-w-5xl">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">Cách hoạt động</h2>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <div className="hidden md:block absolute top-12 left-[15%] right-[15%] h-0.5 bg-gray-200 z-0"></div>
+                {content.howItWorks.map((step, idx) => (
+                  <div key={idx} className="relative z-10 flex flex-col items-center text-center">
+                    <div className={`w-24 h-24 rounded-full bg-white border-4 border-gray-50 shadow-xl flex items-center justify-center mb-6 ${colorClass.split(" ")[1]}`}>
+                      <i className={`${step.iconClass} text-3xl`}></i>
+                    </div>
+                    <div className="text-sm font-bold text-gray-400 mb-2">BƯỚC {step.step}</div>
+                    <h3 className="text-xl font-bold mb-3">{step.title}</h3>
+                    <p className="text-gray-600">{step.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Bento Box Layout */}
+        {content?.bentoBoxes && content.bentoBoxes.length > 0 && (
+          <section className="py-24 bg-gray-900 text-white">
+            <div className="container mx-auto px-4 max-w-6xl">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">Tính năng toàn diện</h2>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+                {content.bentoBoxes.map((box, idx) => (
+                  <div key={idx} className={`relative overflow-hidden rounded-3xl bg-gray-800 p-8 hover:bg-gray-700 transition-colors group ${box.colSpan === 2 ? 'md:col-span-2' : ''}`}>
+                    {box.imageUrl && (
+                       <div className="absolute right-0 bottom-0 w-2/3 h-2/3 opacity-30 group-hover:opacity-60 transition-opacity">
+                          <img src={box.imageUrl} className="w-full h-full object-cover rounded-tl-2xl" alt="" />
+                       </div>
+                    )}
+                    <div className="relative z-10 flex flex-col h-full">
+                      <i className={`${box.iconClass} text-4xl mb-6 ${colorClass.split(" ")[1]}`}></i>
+                      <h3 className="text-2xl font-bold mb-3">{box.title}</h3>
+                      <p className="text-gray-400 max-w-md">{box.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Integrations */}
+        {content?.integrations && content.integrations.length > 0 && (
+          <section className="py-24 bg-white border-t border-gray-100 overflow-hidden">
+            <div className="container mx-auto px-4 max-w-5xl text-center">
+              <h2 className="text-2xl font-bold text-gray-400 mb-12">Kết nối hoàn hảo với các công cụ bạn yêu thích</h2>
+              <div className="flex flex-wrap justify-center gap-8 md:gap-16">
+                {content.integrations.map((app, idx) => (
+                  <div key={idx} className="flex flex-col items-center gap-3 grayscale hover:grayscale-0 opacity-50 hover:opacity-100 transition-all cursor-pointer">
+                    <i className={`${app.iconClass} text-5xl`}></i>
+                    <span className="font-medium">{app.name}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Use Cases */}
+        {content?.useCases && content.useCases.length > 0 && (
+          <section className="py-24 bg-stone-50 border-t border-gray-100">
+            <div className="container mx-auto px-4 max-w-6xl">
+              <h2 className="text-3xl md:text-4xl font-bold text-center mb-16">Được thiết kế cho mọi đội ngũ</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                {content.useCases.map((uc, idx) => (
+                  <div key={idx} className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-2 transition-transform">
+                    <div className={`w-12 h-12 rounded-xl bg-gray-50 flex items-center justify-center mb-4 ${colorClass.split(" ")[1]}`}>
+                       <i className={`${uc.iconClass} text-xl`}></i>
+                    </div>
+                    <h3 className="font-bold text-lg mb-2">{uc.title}</h3>
+                    <p className="text-gray-500 text-sm leading-relaxed">{uc.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Testimonial Section */}
         {content?.testimonial && (
           <section className="py-24 bg-gray-900 text-white">

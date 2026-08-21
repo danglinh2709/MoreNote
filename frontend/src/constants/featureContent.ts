@@ -5,7 +5,7 @@ export interface FeatureData {
   heroImageUrl: string;
   iconClass: string;
   colorClass: string;
-  benefits: {
+  benefits?: {
     iconClass: string;
     title: string;
     description: string;
@@ -17,6 +17,32 @@ export interface FeatureData {
     imagePosition: "left" | "right";
     iconClass: string;
     imageUrl: string;
+  }[];
+  metrics?: { 
+    value: string; 
+    label: string; 
+  }[];
+  howItWorks?: {
+    step: string;
+    title: string;
+    description: string;
+    iconClass: string;
+  }[];
+  useCases?: {
+    title: string;
+    description: string;
+    iconClass: string;
+  }[];
+  integrations?: {
+    name: string;
+    iconClass: string;
+  }[];
+  bentoBoxes?: {
+    title: string;
+    description: string;
+    iconClass: string;
+    colSpan: number;
+    imageUrl?: string;
   }[];
   testimonial?: {
     quote: string;

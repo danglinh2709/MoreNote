@@ -37,6 +37,20 @@ export const cacDoi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  integrations: [
+    { name: "Slack", iconClass: "fa-brands fa-slack" },
+    { name: "Teams", iconClass: "fa-brands fa-microsoft" },
+    { name: "Zoom", iconClass: "fa-solid fa-video" },
+    { name: "Google Drive", iconClass: "fa-brands fa-google-drive" },
+    { name: "Github", iconClass: "fa-brands fa-github" },
+    { name: "Jira", iconClass: "fa-brands fa-jira" }
+  ],
+  useCases: [
+    { title: "Đội ngũ Marketing", description: "Quản lý lịch lên bài, kịch bản video, và brainstorm ý tưởng chiến dịch cùng nhau theo thời gian thực.", iconClass: "fa-solid fa-bullhorn" },
+    { title: "Phòng Kinh doanh", description: "Chia sẻ tài liệu báo giá, theo dõi tiến độ chốt sale và thông tin khách hàng tập trung.", iconClass: "fa-solid fa-chart-line" },
+    { title: "Đội ngũ Lập trình", description: "Viết tài liệu kỹ thuật (Wiki), gắn thẻ PR, và theo dõi log lỗi trực tiếp từ Github.", iconClass: "fa-solid fa-code" },
+    { title: "Ban Lãnh đạo", description: "Tạo bảng điều khiển (Dashboard) theo dõi OKRs và báo cáo tự động từ các phòng ban.", iconClass: "fa-solid fa-briefcase" }
+  ],
   testimonial: {
     quote: "Kể từ khi sử dụng MoreNote cho toàn bộ công ty, số lượng email nội bộ đã giảm 80%. Mọi người chỉ cần vào Teamspace là biết chính xác dự án đang ở giai đoạn nào.",
     author: "CEO, Startup công nghệ 50 người",
