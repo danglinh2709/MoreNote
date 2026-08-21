@@ -1,37 +1,25 @@
-import React from "react";
-import { Link } from "react-router-dom";
-import { enterpriseData } from "@/constants/enterpriseData";
+import React from 'react';
 
 const EnterpriseCTA: React.FC = () => {
-  const { cta } = enterpriseData;
   return (
-    <section className="bg-blue-600 py-20 md:py-32 font-sans relative overflow-hidden text-center text-white">
-      {/* Background Graphic */}
-      <div className="absolute top-0 right-0 p-10 opacity-10 blur-2xl">
-        <div className="w-96 h-96 bg-white rounded-full"></div>
-      </div>
-      
-      <div className="container mx-auto px-4 relative z-10 space-y-10">
-        <div className="space-y-6 max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-5xl font-black leading-tight tracking-tight">
-            {cta.title}
-          </h2>
-          <p className="text-xl md:text-2xl text-blue-100 font-medium">
-            {cta.subtitle}
-          </p>
-        </div>
-        
-        <div className="pt-4">
-          <Link 
-            to="/registration" 
-            className="bg-white text-blue-600 px-12 py-5 rounded-full font-black text-xl shadow-2xl hover:shadow-blue-900/20 hover:-translate-y-1 transition-all inline-block active:scale-95"
-          >
-            {cta.button}
-          </Link>
+    <section className="py-24 md:py-32 bg-white text-center">
+      <div className="container mx-auto px-4 max-w-4xl space-y-10">
+        <h2 className="text-4xl md:text-6xl font-black text-zinc-900 tracking-tight leading-tight">
+          Sẵn sàng nâng tầm đội ngũ của bạn?
+        </h2>
+        <p className="text-xl text-zinc-500 font-medium max-w-2xl mx-auto">
+          Liên hệ với chuyên gia của chúng tôi để được tư vấn gói giải pháp phù hợp nhất cho quy mô công ty bạn. Khởi tạo Không gian làm việc chung trong vòng chưa đầy 5 phút.
+        </p>
+        <div className="pt-6 flex flex-col sm:flex-row justify-center gap-4">
+          <button className="px-10 h-14 bg-zinc-900 text-white font-bold rounded-2xl hover:bg-zinc-800 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1">
+            Liên hệ Kinh doanh
+          </button>
+          <button className="px-10 h-14 bg-white text-zinc-900 border border-zinc-200 font-bold rounded-2xl hover:bg-zinc-50 transition-all shadow-sm hover:shadow-md">
+            Xem Bảng giá
+          </button>
         </div>
       </div>
     </section>
   );
 };
-
 export default EnterpriseCTA;
