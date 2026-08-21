@@ -115,12 +115,22 @@ export const featureContent: Record<string, FeatureData> = {
     title: "Các đội",
     heroHeadline: "Cùng nhau làm việc, kiến tạo tương lai",
     heroDescription: "Xóa bỏ rào cản phòng ban. Xây dựng một nguồn tri thức duy nhất (Single Source of Truth) cho toàn bộ doanh nghiệp của bạn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-people-group",
     colorClass: "bg-orange-50 text-orange-600",
     benefits: [
       { iconClass: "fa-solid fa-house-user", title: "Teamspaces", description: "Không gian làm việc riêng cho từng phòng ban, dự án với quyền truy cập độc lập." },
       { iconClass: "fa-solid fa-comments", title: "Bình luận & Thảo luận", description: "Trao đổi ý kiến trực tiếp trên từng đoạn văn bản, mention đồng nghiệp dễ dàng." },
       { iconClass: "fa-solid fa-shield-halved", title: "Bảo mật & Quyền hạn", description: "Phân quyền chi tiết (Viewer, Commenter, Editor) cho từng thành viên." }
+    ],
+    detailedSections: [
+      {
+        title: "Tạo không gian số chung",
+        description: "Xóa tan nỗi lo 'File báo cáo quý trước ai đang giữ?'. Tạo một Wiki nội bộ cực mạnh, nơi mọi tài liệu, quy trình và văn hóa công ty được lưu trữ ngăn nắp, giúp nhân sự mới (onboarding) làm quen công việc nhanh chóng.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-folder-open",
+        imageUrl: "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "tinh-nang-ai": {
@@ -210,48 +220,88 @@ export const featureContent: Record<string, FeatureData> = {
     title: "Tìm kiếm nâng cao",
     heroHeadline: "Tìm kim đáy bể trong chớp mắt",
     heroDescription: "Không cần nhớ bạn đã lưu tài liệu ở đâu. Hệ thống tìm kiếm toàn văn bản (Full-text Search) sẽ lục tìm trong từng ngóc ngách.",
+    heroImageUrl: "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-magnifying-glass",
     colorClass: "bg-rose-50 text-rose-600",
     benefits: [
       { iconClass: "fa-solid fa-filter", title: "Bộ lọc mạnh mẽ", description: "Tìm kiếm theo ngày tạo, người chỉnh sửa, loại tài liệu và thẻ tags." },
       { iconClass: "fa-solid fa-magnifying-glass-plus", title: "Tìm trong tệp đính kèm", description: "Quét nội dung bên trong file PDF, hình ảnh (OCR) và file văn phòng." },
       { iconClass: "fa-solid fa-bolt", title: "Điều hướng nhanh", description: "Sử dụng phím tắt (Ctrl+P / Cmd+P) để nhảy nhanh đến ghi chú bất kỳ." }
+    ],
+    detailedSections: [
+      {
+        title: "Tìm kiếm thần tốc (Omni Search)",
+        description: "Bất kể bạn có 10,000 ghi chú, tốc độ tìm kiếm luôn ở mức mili-giây. Thuật toán tìm kiếm thông minh hiểu được cả lỗi chính tả (fuzzy search) và ưu tiên hiển thị các tài liệu bạn hay mở nhất.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-bolt-lightning",
+        imageUrl: "https://images.unsplash.com/photo-1512758117926-571de403e04e?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "quet-tai-lieu": {
     title: "Quét tài liệu",
     heroHeadline: "Số hóa giấy tờ của bạn bằng Camera",
     heroDescription: "Sử dụng ứng dụng MoreNote trên di động để chụp lại hóa đơn, danh thiếp, bảng trắng và chuyển chúng thành tài liệu số.",
+    heroImageUrl: "https://images.unsplash.com/photo-1588534440049-74d1a6e9bbdf?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-expand",
     colorClass: "bg-cyan-50 text-cyan-600",
     benefits: [
       { iconClass: "fa-solid fa-crop", title: "Tự động căn chỉnh", description: "Tự động nhận diện viền giấy, loại bỏ phối cảnh và tăng độ tương phản." },
       { iconClass: "fa-solid fa-font", title: "Nhận dạng chữ viết (OCR)", description: "Chuyển đổi hình ảnh quét thành văn bản có thể sao chép và tìm kiếm được." },
       { iconClass: "fa-solid fa-address-card", title: "Quét danh thiếp", description: "Trích xuất thông tin liên hệ từ danh thiếp và lưu thẳng vào danh bạ." }
+    ],
+    detailedSections: [
+      {
+        title: "Nhận diện chữ viết tay",
+        description: "Không chỉ nhận diện chữ in trên sách báo, công nghệ AI OCR của chúng tôi có khả năng đọc hiểu chữ viết tay trên sổ tay, bảng trắng và chuyển đổi thành văn bản kỹ thuật số chỉ trong vài giây.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-pen-fancy",
+        imageUrl: "https://images.unsplash.com/photo-1544411047-c45ba8ba0c8d?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "ca-nhan-hoa": {
     title: "Cá nhân hóa",
     heroHeadline: "Tùy biến sổ tay theo phong cách của bạn",
     heroDescription: "Không ai giống ai, và không gian làm việc của bạn cũng vậy. Tùy chỉnh màu sắc, giao diện và các công cụ hiển thị.",
+    heroImageUrl: "https://images.unsplash.com/photo-1525909002-1b05e0c869d8?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-palette",
     colorClass: "bg-pink-50 text-pink-600",
     benefits: [
       { iconClass: "fa-solid fa-moon", title: "Giao diện Tối (Dark Mode)", description: "Bảo vệ mắt khi làm việc buổi tối với Dark Mode hiện đại, tinh tế." },
       { iconClass: "fa-solid fa-images", title: "Ảnh bìa & Icon", description: "Trang trí từng ghi chú bằng emoji, biểu tượng tùy chỉnh và cover ảnh động." },
       { iconClass: "fa-solid fa-font", title: "Typography linh hoạt", description: "Lựa chọn font chữ (Serif, Sans-Serif, Mono) phù hợp với cảm hứng viết." }
+    ],
+    detailedSections: [
+      {
+        title: "Tự tạo không gian khơi nguồn cảm hứng",
+        description: "Chọn từ thư viện hàng trăm ảnh bìa chất lượng cao hoặc tải lên hình ảnh cá nhân của bạn. Thay đổi màu sắc các khối văn bản để làm nổi bật thông tin quan trọng. Sổ tay của bạn, quy tắc của bạn.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-wand-magic-sparkles",
+        imageUrl: "https://images.unsplash.com/photo-1507238692062-810f1c6d0cc8?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "nhiem-vu": {
     title: "Nhiệm vụ",
     heroHeadline: "Từ ý tưởng đến hành động thực tế",
     heroDescription: "Mọi dự án đều bắt đầu từ một ghi chú. Chuyển đổi các dòng chữ thành hệ thống quản lý Kanban chuyên nghiệp.",
+    heroImageUrl: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-check-double",
     colorClass: "bg-emerald-50 text-emerald-600",
     benefits: [
       { iconClass: "fa-solid fa-table-columns", title: "Chế độ xem Kanban", description: "Kéo thả các công việc qua các cột (To-do, Doing, Done) một cách trực quan." },
       { iconClass: "fa-solid fa-user-plus", title: "Giao việc (Assign)", description: "Chỉ định người chịu trách nhiệm cho từng đầu việc nhỏ trong dự án." },
       { iconClass: "fa-solid fa-bell", title: "Theo dõi tiến độ", description: "Nhận thông báo khi nhiệm vụ gần đến hạn chót (Deadline)." }
+    ],
+    detailedSections: [
+      {
+        title: "Hiển thị công việc tập trung",
+        description: "Đừng để các công việc nằm rải rác ở hàng chục ghi chú khác nhau. Tính năng 'My Tasks' tự động thu gom mọi tác vụ được giao cho bạn trên toàn bộ hệ thống về một màn hình duy nhất.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-list-check",
+        imageUrl: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "lich": {
@@ -287,108 +337,198 @@ export const featureContent: Record<string, FeatureData> = {
     title: "Phiên âm AI",
     heroHeadline: "Chuyển giọng nói thành văn bản chính xác",
     heroDescription: "Bạn vừa ghi âm một cuộc phỏng vấn? AI của chúng tôi sẽ chuyển toàn bộ file audio thành văn bản trong tíc tắc với độ chính xác cao.",
+    heroImageUrl: "https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-ear-listen",
     colorClass: "bg-blue-50 text-blue-600",
     benefits: [
       { iconClass: "fa-solid fa-microphone-lines", title: "Ghi âm trực tiếp", description: "Vừa nói vừa nhìn thấy văn bản được gõ ra theo thời gian thực." },
       { iconClass: "fa-solid fa-users-rays", title: "Nhận diện nhiều người nói", description: "Tự động phân biệt và đánh dấu giọng nói của các diễn giả khác nhau." },
       { iconClass: "fa-solid fa-language", title: "Đa ngôn ngữ", description: "Hỗ trợ phiên âm cho tiếng Việt, tiếng Anh và hàng chục ngôn ngữ toàn cầu." }
+    ],
+    detailedSections: [
+      {
+        title: "Xử lý âm thanh thông minh",
+        description: "Không còn phải chật vật tua đi tua lại các đoạn ghi âm mờ. Thuật toán lọc nhiễu tự động sẽ làm rõ lời nói, tách bạch giọng từng người (Speaker Diarization) kể cả khi mọi người đang tranh luận sôi nổi.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-waveform",
+        imageUrl: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "viet-lai-ai": {
     title: "Viết lại AI",
     heroHeadline: "Trau chuốt câu chữ như một chuyên gia",
     heroDescription: "Chỉ cần viết nháp, AI sẽ giúp bạn cấu trúc lại đoạn văn để trở nên chuyên nghiệp, thuyết phục hoặc ngắn gọn hơn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1455390582262-044cdead27d8?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-pen-nib",
     colorClass: "bg-purple-50 text-purple-600",
     benefits: [
       { iconClass: "fa-solid fa-briefcase", title: "Văn phong Chuyên nghiệp", description: "Biến một câu phàn nàn thành một email gửi đối tác lịch sự, trang trọng." },
       { iconClass: "fa-solid fa-scissors", title: "Làm ngắn gọn", description: "Cắt bỏ những từ ngữ dư thừa, đi thẳng vào vấn đề." },
       { iconClass: "fa-solid fa-face-smile", title: "Điều chỉnh Tone giọng", description: "Lựa chọn các phong cách: Hài hước, thân thiện, quyết đoán, v.v." }
+    ],
+    detailedSections: [
+      {
+        title: "Tự động phát hiện văn cảnh",
+        description: "Hệ thống AI không chỉ thay đổi từ vựng mà còn thay đổi cả cấu trúc câu dựa trên đối tượng mà bạn đang hướng tới. Viết một email cho sếp sẽ khác hoàn toàn với tin nhắn gửi đồng nghiệp.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-wand-sparkles",
+        imageUrl: "https://images.unsplash.com/photo-1587614313085-5da51cebd8ac?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "chuyen-van-ban-thanh-giong-noi-bang-ai": {
     title: "Chuyển văn bản thành giọng nói bằng AI",
     heroHeadline: "Để tài liệu tự cất tiếng nói",
     heroDescription: "Giảm mỏi mắt bằng cách 'nghe' tài liệu thay vì 'đọc'. Giọng đọc AI tự nhiên như người thật.",
+    heroImageUrl: "https://images.unsplash.com/photo-1528696892704-5e1122852276?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-volume-high",
     colorClass: "bg-indigo-50 text-indigo-600",
     benefits: [
       { iconClass: "fa-solid fa-headphones", title: "Giọng đọc tự nhiên", description: "Sử dụng công nghệ Neural TTS mang lại ngữ điệu cảm xúc, ngắt nghỉ hợp lý." },
       { iconClass: "fa-solid fa-gauge-high", title: "Tùy chỉnh tốc độ", description: "Nghe nhanh (1.5x, 2x) để tiết kiệm thời gian tiếp thu kiến thức." },
       { iconClass: "fa-solid fa-download", title: "Xuất file âm thanh", description: "Tải xuống dưới dạng MP3 để nghe trên xe hoặc khi đang tập thể dục." }
+    ],
+    detailedSections: [
+      {
+        title: "Nghe tài liệu như Podcast",
+        description: "Lựa chọn hàng chục giọng đọc (Nam/Nữ, Miền Bắc/Nam) cực kỳ truyền cảm. Rất thích hợp để bạn tiêu thụ nội dung (các bài báo dài, tài liệu học thuật) khi đang lái xe hoặc làm việc nhà.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-podcast",
+        imageUrl: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "nguoi-ghi-chep-cuoc-hop-ai": {
     title: "Người ghi chép cuộc họp AI",
     heroHeadline: "Thư ký ảo cho mọi cuộc họp",
     heroDescription: "Tham gia các cuộc họp Zoom, Meet hay Teams, AI sẽ tự động ghi chép biên bản (Meeting Minutes) và tóm tắt những quyết định quan trọng.",
+    heroImageUrl: "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-user-tie",
     colorClass: "bg-teal-50 text-teal-600",
     benefits: [
       { iconClass: "fa-solid fa-file-signature", title: "Tóm tắt cuộc họp", description: "Tự động phân loại: Tóm tắt, Quyết định được thông qua, Điểm cần làm rõ." },
       { iconClass: "fa-solid fa-clipboard-check", title: "Trích xuất Action Items", description: "Tự động tạo danh sách công việc (To-do) gán cho từng người sau cuộc họp." },
       { iconClass: "fa-solid fa-robot", title: "Tích hợp Bot", description: "Mời bot vào cuộc họp online để nó tự động tham dự và ghi âm." }
+    ],
+    detailedSections: [
+      {
+        title: "Tự động trích xuất hành động (Action items)",
+        description: "Điều đáng sợ nhất của một cuộc họp là sự lãng quên sau khi kết thúc. AI của chúng tôi sẽ tự động phân tích ngữ cảnh, phát hiện lời hứa hẹn và gán đầu việc (Task) cho đích danh từng cá nhân tham gia.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-list-check",
+        imageUrl: "https://images.unsplash.com/photo-1542626991-cbc4e32524cc?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "bieu-do-ai": {
     title: "Biểu đồ AI",
     heroHeadline: "Vẽ sơ đồ tư duy bằng câu lệnh",
     heroDescription: "Bạn chỉ cần gõ ý tưởng, AI sẽ tự động sinh ra các sơ đồ tư duy (Mindmap), lưu đồ (Flowchart) trực quan tuyệt đẹp.",
+    heroImageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-diagram-project",
     colorClass: "bg-cyan-50 text-cyan-600",
     benefits: [
       { iconClass: "fa-solid fa-brain", title: "Mindmap tự động", description: "Biến một bài viết dài thành cấu trúc cây tư duy ngắn gọn." },
       { iconClass: "fa-solid fa-code", title: "Hỗ trợ Mermaid", description: "Sinh code MermaidJS để tạo các Sequence, Gantt chart kỹ thuật." },
       { iconClass: "fa-solid fa-pen-ruler", title: "Tùy chỉnh dễ dàng", description: "Thoải mái kéo thả, đổi màu sắc các khối (nodes) sau khi AI tạo." }
+    ],
+    detailedSections: [
+      {
+        title: "Biến văn bản thành hình ảnh đồ họa",
+        description: "Đôi khi hàng nghìn từ ngữ lại không dễ hiểu bằng một biểu đồ. Chỉ cần bôi đen một tài liệu phân tích rắc rối và yêu cầu AI vẽ lại nó thành Lưu đồ (Flowchart) hoặc Biểu đồ quan hệ. Tốc độ sinh ảnh chỉ tính bằng giây.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-chart-pie",
+        imageUrl: "https://images.unsplash.com/photo-1543286386-2e659306cd6c?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "may-do-ai": {
     title: "Máy dò AI",
     heroHeadline: "Kiểm tra tính chân thực của văn bản",
     heroDescription: "Xác minh xem một tài liệu, bài luận hay email được viết bởi con người hay được sinh ra bởi các công cụ AI khác.",
+    heroImageUrl: "https://images.unsplash.com/photo-1535378620166-273708d44e4c?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-radar",
     colorClass: "bg-rose-50 text-rose-600",
     benefits: [
       { iconClass: "fa-solid fa-percent", title: "Chấm điểm AI", description: "Đưa ra tỷ lệ phần trăm văn bản có khả năng được tạo bởi máy." },
       { iconClass: "fa-solid fa-highlighter", title: "Đánh dấu đoạn đáng ngờ", description: "Tô sáng (Highlight) các câu văn có cấu trúc máy móc, thiếu tự nhiên." },
       { iconClass: "fa-solid fa-shield-halved", title: "Dành cho Giáo dục", description: "Công cụ đắc lực cho giáo viên trong việc kiểm tra đạo văn và AI." }
+    ],
+    detailedSections: [
+      {
+        title: "Công cụ minh bạch số",
+        description: "Nhờ vào mạng nơ-ron phân tích độ phức tạp ngôn từ (Perplexity) và độ ngẫu nhiên, hệ thống máy dò có thể nhận diện với độ chính xác lên tới 98% đối với các nội dung sinh ra từ ChatGPT hay Claude, bảo vệ tính toàn vẹn của tác phẩm.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-magnifying-glass",
+        imageUrl: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "trinh-chinh-sua-pdf": {
     title: "Trình chỉnh sửa PDF",
     heroHeadline: "Thao tác trên PDF nhanh gọn, mượt mà",
     heroDescription: "Ký tên, gộp trang, điền form hoặc thêm ghi chú trực tiếp lên các tệp PDF mà không cần phần mềm bên thứ 3.",
+    heroImageUrl: "https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-file-pdf",
     colorClass: "bg-red-50 text-red-600",
     benefits: [
       { iconClass: "fa-solid fa-signature", title: "Chữ ký điện tử", description: "Vẽ hoặc tải lên chữ ký cá nhân để ký hợp đồng số nhanh chóng." },
       { iconClass: "fa-solid fa-note-sticky", title: "Thêm Sticky Notes", description: "Gắn các bình luận, giải thích lên bất kỳ vị trí nào trên tài liệu." },
       { iconClass: "fa-solid fa-object-ungroup", title: "Tách & Gộp trang", description: "Sắp xếp lại thứ tự trang, xóa trang thừa hoặc gộp nhiều file PDF làm một." }
+    ],
+    detailedSections: [
+      {
+        title: "Chữ ký số và Điền form biểu mẫu",
+        description: "Nhận được một hợp đồng PDF? Đừng in ra. Bạn chỉ cần mở nó trên MoreNote, thêm Textbox, đánh dấu tick vào các ô vuông và kéo chữ ký cá nhân của mình vào đúng vị trí. Toàn bộ thao tác chỉ mất 30 giây.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-pen-fancy",
+        imageUrl: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "trinh-chuyen-doi-pdf": {
     title: "Trình chuyển đổi PDF",
     heroHeadline: "Chuyển đổi định dạng không biên giới",
     heroDescription: "Biến file PDF thành tài liệu Word, Excel, hình ảnh hoặc nhập trực tiếp văn bản từ PDF vào sổ tay MoreNote của bạn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-right-left",
     colorClass: "bg-orange-50 text-orange-600",
     benefits: [
       { iconClass: "fa-solid fa-file-word", title: "PDF sang Word", description: "Giữ nguyên cấu trúc, font chữ và hình ảnh khi chuyển sang MS Word." },
       { iconClass: "fa-solid fa-file-image", title: "PDF sang JPG/PNG", description: "Trích xuất từng trang PDF thành các tệp hình ảnh sắc nét." },
       { iconClass: "fa-solid fa-file-import", title: "Import vào MoreNote", description: "Chuyển đổi tức thì nội dung PDF thành khối văn bản (Blocks) có thể chỉnh sửa." }
+    ],
+    detailedSections: [
+      {
+        title: "Bảo toàn nguyên vẹn Layout",
+        description: "Lỗi font chữ? Hình ảnh bay tứ tung? Điều đó sẽ không xảy ra. Trình chuyển đổi sử dụng bộ parse AI để nhận diện từng bảng biểu (Tables), canh lề (Margins), đảm bảo file Word của bạn giống hệ file gốc đến 99%.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-wand-magic-sparkles",
+        imageUrl: "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "so-tay-truc-tuyen": {
     title: "Sổ tay trực tuyến",
     heroHeadline: "Gắn kết tri thức mọi lúc, mọi nơi",
     heroDescription: "Lưu giữ an toàn trên đám mây, Sổ tay trực tuyến của MoreNote là trung tâm kiến thức kỹ thuật số đồng hành suốt đời cùng bạn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1507925922849-cbe9c00b73c9?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-book",
     colorClass: "bg-emerald-50 text-emerald-600",
     benefits: [
       { iconClass: "fa-solid fa-shield-cat", title: "Bảo vệ riêng tư", description: "Dữ liệu được mã hóa hai chiều. Chỉ bạn mới có chìa khóa truy cập (E2EE)." },
       { iconClass: "fa-solid fa-clock-rotate-left", title: "Auto-save", description: "Không bao giờ lo mất dữ liệu, mọi phím bạn gõ đều được lưu liên tục." },
       { iconClass: "fa-solid fa-laptop-code", title: "Ứng dụng Native", description: "Cài đặt trên Windows, macOS, iOS và Android để có tốc độ mượt mà nhất." }
+    ],
+    detailedSections: [
+      {
+        title: "Truy cập xuyên suốt các thiết bị",
+        description: "Bắt đầu viết một bài luận trên máy tính Windows ở cơ quan. Khi đi trên tàu điện về nhà, bạn mở iPhone ra và tiếp tục viết chính xác chỗ bạn vừa dừng lại. Sự liền mạch là chìa khóa của năng suất.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-mobile-screen",
+        imageUrl: "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   }
 };
