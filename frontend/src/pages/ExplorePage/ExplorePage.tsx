@@ -17,8 +17,22 @@ const ExplorePage: React.FC = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-white pt-12 pb-16 md:pt-16 md:pb-24 border-b border-gray-100">
-          <div className="container mx-auto px-4 text-center max-w-4xl space-y-8">
+        <section className="bg-white pt-12 pb-16 md:pt-16 md:pb-24 border-b border-gray-100 relative overflow-hidden">
+          {/* Animated Background Blobs */}
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-full pointer-events-none opacity-50 z-0">
+             <motion.div 
+               animate={{ scale: [1, 1.1, 1], rotate: [0, 90, 0] }}
+               transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+               className="absolute top-[-20%] left-[-10%] w-[500px] h-[500px] rounded-full bg-blue-100 blur-[100px]"
+             />
+             <motion.div 
+               animate={{ scale: [1, 1.2, 1], rotate: [0, -90, 0] }}
+               transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+               className="absolute bottom-[-20%] right-[-10%] w-[400px] h-[400px] rounded-full bg-purple-100 blur-[100px]"
+             />
+          </div>
+
+          <div className="container mx-auto px-4 text-center max-w-4xl space-y-8 relative z-10">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -72,7 +86,16 @@ const ExplorePage: React.FC = () => {
                 </div>
 
                 {/* Feature Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <motion.div 
+                  variants={{
+                    hidden: { opacity: 0 },
+                    show: { opacity: 1, transition: { staggerChildren: 0.1 } }
+                  }}
+                  initial="hidden"
+                  whileInView="show"
+                  viewport={{ once: true, margin: "-50px" }}
+                  className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+                >
                   {section.items.map((item, idx) => {
                     const content = featureContent[item.slug];
                     const iconClass = content?.iconClass || "fa-solid fa-cube";
@@ -82,27 +105,28 @@ const ExplorePage: React.FC = () => {
                       : "Khám phá cách tính năng này giúp bạn tối ưu hóa công việc hàng ngày.";
 
                     return (
-                      <Link 
-                        key={idx} 
-                        to={`/explore/${item.slug}`}
-                        className="group bg-white rounded-3xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 hover:-translate-y-1 flex flex-col h-full"
-                      >
-                        <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110 ${colorClass}`}>
-                          <i className={`${iconClass} text-2xl`}></i>
-                        </div>
-                        <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
-                          {item.label}
-                        </h3>
-                        <p className="text-gray-500 font-medium text-sm leading-relaxed mb-6 flex-1">
-                          {shortDesc}
-                        </p>
-                        <div className="flex items-center gap-2 text-sm font-bold text-blue-600 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 mt-auto">
-                          Tìm hiểu thêm <i className="fa-solid fa-arrow-right"></i>
-                        </div>
-                      </Link>
+                      <motion.div key={idx} variants={{ hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0 } }} className="h-full">
+                        <Link 
+                          to={`/explore/${item.slug}`}
+                          className="group bg-white rounded-3xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 hover:-translate-y-1 flex flex-col h-full"
+                        >
+                          <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110 ${colorClass}`}>
+                            <i className={`${iconClass} text-2xl`}></i>
+                          </div>
+                          <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
+                            {item.label}
+                          </h3>
+                          <p className="text-gray-500 font-medium text-sm leading-relaxed mb-6 flex-1">
+                            {shortDesc}
+                          </p>
+                          <div className="flex items-center gap-2 text-sm font-bold text-blue-600 opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 mt-auto">
+                            Tìm hiểu thêm <i className="fa-solid fa-arrow-right"></i>
+                          </div>
+                        </Link>
+                      </motion.div>
                     );
                   })}
-                </div>
+                </motion.div>
               </motion.div>
             ))}
 
