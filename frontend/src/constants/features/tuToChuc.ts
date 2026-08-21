@@ -4,7 +4,7 @@ export const tuToChuc: FeatureData = {
   title: "Tự tổ chức",
   heroHeadline: "Xây dựng không gian làm việc của riêng bạn",
   heroDescription: "Tạm biệt mớ bòng bong tài liệu không lối thoát. Khung làm việc linh hoạt của MoreNote cho phép bạn tùy ý cấu trúc lại mọi thứ từ một ghi chú đơn giản đến toàn bộ tài liệu của cả một tập đoàn.",
-  heroImageUrl: "https://images.unsplash.com/photo-1507925922849-cbe9c00b73c9?auto=format&fit=crop&q=80&w=1200",
+  heroImageUrl: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=1200",
   iconClass: "fa-solid fa-sitemap",
   colorClass: "bg-purple-50 text-purple-600",
   benefits: [

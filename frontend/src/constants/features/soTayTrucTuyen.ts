@@ -20,7 +20,7 @@ export const soTayTrucTuyen: FeatureData = {
       description: "Dành riêng cho iPad và thiết bị cảm ứng: Ứng dụng hỗ trợ ghi chú bằng bút Stylus cực kỳ mượt mà. Ứng dụng công nghệ chống tỳ tay (Palm Rejection) và nhận diện lực nhấn, mang lại cảm giác viết chân thật nhất, đồng thời AI có thể đọc và tìm kiếm đoạn chữ viết tay đó.",
       imagePosition: "right",
       iconClass: "fa-solid fa-pen-nib",
-      imageUrl: "https://images.unsplash.com/photo-1544411047-c45ba8ba0c8d?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800"
     },
     {
       title: "Hàng trăm Template (Mẫu) có sẵn",

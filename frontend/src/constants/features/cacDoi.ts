@@ -34,7 +34,7 @@ export const cacDoi: FeatureData = {
       description: "SSO (Single Sign-On) tích hợp với Google Workspace và Microsoft Entra ID. Quản trị viên (Admin) có thể cấp quyền truy cập hoặc thu hồi quyền của nhân viên ngay lập tức khi họ rời công ty, đảm bảo an toàn tuyệt đối cho tài sản trí tuệ của doanh nghiệp.",
       imagePosition: "right",
       iconClass: "fa-solid fa-key",
-      imageUrl: "https://images.unsplash.com/photo-1563986768494-4dee2763ff0f?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&q=80&w=800"
     }
   ],
   testimonial: {

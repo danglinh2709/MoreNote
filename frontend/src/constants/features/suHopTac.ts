@@ -34,7 +34,7 @@ export const suHopTac: FeatureData = {
       description: "Bạn cần làm việc với khách hàng hoặc đối tác bên ngoài? Chỉ cần gửi email mời họ tham gia với tư cách Guest. Họ chỉ nhìn thấy chính xác tài liệu mà bạn cho phép, mà không tốn thêm chi phí mua tài khoản mới.",
       imagePosition: "right",
       iconClass: "fa-solid fa-envelope-open-text",
-      imageUrl: "https://images.unsplash.com/photo-1556761175-5973dc0f32d7?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
     }
   ],
   testimonial: {

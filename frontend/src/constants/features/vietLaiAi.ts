@@ -4,7 +4,7 @@ export const vietLaiAi: FeatureData = {
   title: "Viết lại AI",
   heroHeadline: "Trau chuốt câu chữ như một chuyên gia",
   heroDescription: "Bạn có ý tưởng nhưng không biết diễn đạt sao cho hay? Chỉ cần viết nháp những gì bạn nghĩ, AI sẽ giúp bạn cấu trúc lại đoạn văn để trở nên chuyên nghiệp, thuyết phục hoặc ngắn gọn hơn tùy theo mục đích.",
-  heroImageUrl: "https://images.unsplash.com/photo-1455390582262-044cdead27d8?auto=format&fit=crop&q=80&w=1200",
+  heroImageUrl: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=1200",
   iconClass: "fa-solid fa-pen-nib",
   colorClass: "bg-purple-50 text-purple-600",
   benefits: [

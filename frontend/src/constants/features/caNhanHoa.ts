@@ -20,14 +20,14 @@ export const caNhanHoa: FeatureData = {
       description: "Một không gian đẹp sẽ kích thích sự sáng tạo. Chọn từ thư viện hàng trăm ảnh bìa chất lượng cao từ Unsplash hoặc tải lên ảnh GIF động cá nhân của bạn. Thay đổi màu nền của các khối văn bản để làm nổi bật thông tin. Sổ tay của bạn, quy tắc nghệ thuật của bạn.",
       imagePosition: "right",
       iconClass: "fa-solid fa-wand-magic-sparkles",
-      imageUrl: "https://images.unsplash.com/photo-1507238692062-810f1c6d0cc8?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1555421689-491a97ff2040?auto=format&fit=crop&q=80&w=800"
     },
     {
       title: "Chủ đề (Themes) phong phú",
       description: "Không chỉ dừng lại ở Light và Dark Mode. Bạn có thể áp dụng các bộ Theme do cộng đồng thiết kế: Theme phong cách Cyberpunk neon rực rỡ, hay Theme Minimalist trắng đen tối giản. Bạn thậm chí có thể can thiệp bằng Custom CSS (Dành cho bản Desktop).",
       imagePosition: "left",
       iconClass: "fa-solid fa-swatchbook",
-      imageUrl: "https://images.unsplash.com/photo-1627728731383-09419139f4ff?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800"
     }
   ],
   testimonial: {

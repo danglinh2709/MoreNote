@@ -34,7 +34,7 @@ export const tinhNangAi: FeatureData = {
       description: "Đây là tính năng mang tính cách mạng. Không chỉ tạo nội dung mới, bạn có thể trò chuyện trực tiếp với kho tài liệu cũ của mình. Hãy hỏi: 'Tuần trước tôi đã ghi chú gì về dự án thiết kế UI?' - AI sẽ quét hàng nghìn ghi chú của bạn và tổng hợp ra câu trả lời chính xác kèm theo link dẫn đến bản gốc.",
       imagePosition: "right",
       iconClass: "fa-solid fa-comments",
-      imageUrl: "https://images.unsplash.com/photo-1655393008684-1808e040bf6c?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
     }
   ],
   testimonial: {

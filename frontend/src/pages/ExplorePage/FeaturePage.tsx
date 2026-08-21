@@ -1,4 +1,4 @@
-import React, { useMemo } from "react";
+import React, { useMemo, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
@@ -7,6 +7,10 @@ import { featureContent } from "@/constants/featureContent";
 
 const FeaturePage: React.FC = () => {
   const { featureId } = useParams<{ featureId: string }>();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [featureId]);
 
   // Find the label for the current featureId from commonData (fallback)
   const featureLabel = useMemo(() => {

@@ -4,7 +4,7 @@ export const quetTaiLieu: FeatureData = {
   title: "Quét tài liệu",
   heroHeadline: "Biến điện thoại thành máy quét di động",
   heroDescription: "Số hóa giấy tờ, hóa đơn, danh thiếp và bảng trắng ngay lập tức. Sử dụng camera trên ứng dụng di động MoreNote, mọi tài liệu vật lý của bạn sẽ biến thành văn bản số hoàn hảo.",
-  heroImageUrl: "https://images.unsplash.com/photo-1588534440049-74d1a6e9bbdf?auto=format&fit=crop&q=80&w=1200",
+  heroImageUrl: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&q=80&w=1200",
   iconClass: "fa-solid fa-expand",
   colorClass: "bg-cyan-50 text-cyan-600",
   benefits: [
@@ -20,14 +20,14 @@ export const quetTaiLieu: FeatureData = {
       description: "Không chỉ nhận diện chữ in (trên sách báo), công nghệ học máy của chúng tôi có khả năng đọc hiểu chữ viết tay trên sổ tay truyền thống, ghi chú trên giấy nhớ (Sticky notes) và chuyển đổi thành văn bản kỹ thuật số với độ chính xác cao đối với tiếng Anh và tiếng Việt.",
       imagePosition: "left",
       iconClass: "fa-solid fa-pen-fancy",
-      imageUrl: "https://images.unsplash.com/photo-1544411047-c45ba8ba0c8d?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800"
     },
     {
       title: "Số hóa toàn diện",
       description: "Hãy chấm dứt cảnh lục lọi đống hóa đơn giấy mỗi dịp khai thuế. Chụp ảnh biên lai, lưu vào một thư mục 'Thuế 2024'. Cuối năm, bạn có thể xuất toàn bộ ra file PDF và gửi cho Kế toán chỉ với một nút bấm. Văn phòng không giấy tờ bắt đầu từ đây.",
       imagePosition: "right",
       iconClass: "fa-solid fa-receipt",
-      imageUrl: "https://images.unsplash.com/photo-1620662991040-5f2122616259?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
     }
   ],
   testimonial: {

@@ -20,7 +20,7 @@ export const timKiemNangCao: FeatureData = {
       description: "Bất kể bạn có 10,000 ghi chú, tốc độ tìm kiếm luôn được tối ưu ở mức mili-giây. Bằng việc xây dựng chỉ mục (Index) chạy ngầm trên thiết bị nội bộ, hệ thống sẽ trả về kết quả gần như tức thời ngay khi ngón tay bạn vừa rời khỏi bàn phím.",
       imagePosition: "right",
       iconClass: "fa-solid fa-bolt-lightning",
-      imageUrl: "https://images.unsplash.com/photo-1512758117926-571de403e04e?auto=format&fit=crop&q=80&w=800"
+      imageUrl: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&q=80&w=800"
     },
     {
       title: "Toán tử tìm kiếm (Search Operators)",
