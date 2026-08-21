@@ -1,59 +1,65 @@
-import React from "react";
-import { useNavigate } from "react-router-dom";
-import { landingData } from "@/constants/landingData";
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ROUTES } from '@/constants/routes';
+import { motion } from 'framer-motion';
 
 const Introduction: React.FC = () => {
-  const navigate = useNavigate();
-  const { introduction } = landingData;
-
   return (
-    <section className="bg-white py-16 md:py-24 overflow-hidden font-sans">
-      <div className="container mx-auto px-4 flex flex-col md:flex-row items-center gap-12 md:gap-20">
-        {/* Left Content */}
-        <div className="flex-1 space-y-8 animate-in slide-in-from-left duration-700">
-          <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
-            {introduction.title} {" "}
-            <span className="text-blue-600 block md:inline underline decoration-blue-200 decoration-8 underline-offset-4">
-              {introduction.titleSpan}
-            </span>
-          </h1>
-          <p className="text-lg md:text-xl text-gray-600 leading-relaxed max-w-2xl">
-            {introduction.content}
-          </p>
-          <div className="pt-4">
-            <button 
-              onClick={() => navigate("/registration")}
-              className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all active:scale-95"
-            >
-              {introduction.cta}
-            </button>
+    <section className="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-white text-center">
+      {/* Abstract Background */}
+      <div className="absolute inset-0 w-full h-full -z-10 overflow-hidden">
+         <div className="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-gradient-to-b from-indigo-50 via-white to-white blur-[100px] rounded-full opacity-80 pointer-events-none"></div>
+      </div>
+
+      <div className="container mx-auto px-4 max-w-6xl">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="space-y-8"
+        >
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-sm font-bold text-blue-600 shadow-sm">
+            <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+            MoreNote AI 2.0 đã ra mắt
           </div>
           
-          <div className="flex items-center space-x-4 text-gray-400">
-            <div className="flex -space-x-2">
-              {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="w-8 h-8 rounded-full border-2 border-white bg-gray-200 overflow-hidden">
-                  <img src={`https://i.pravatar.cc/150?u=${i}`} alt="user" />
-                </div>
-              ))}
-            </div>
-            <p className="text-sm font-medium">Joined by 10,000+ creators</p>
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-zinc-900 tracking-tighter leading-[1.05]">
+            Nghĩ lớn hơn.<br className="hidden md:block"/>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-500">Làm việc thông minh hơn.</span>
+          </h1>
+          
+          <p className="text-xl md:text-2xl text-zinc-500 font-medium max-w-3xl mx-auto leading-relaxed pt-2">
+            Không gian làm việc hợp nhất thế hệ mới. Trợ lý AI tích hợp giúp bạn viết, lên kế hoạch và sắp xếp mọi thứ trong chớp mắt.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-6">
+            <Link to={ROUTES.REGISTRATION}>
+              <button className="w-full sm:w-auto px-8 h-14 bg-zinc-900 text-white font-bold rounded-2xl hover:bg-zinc-800 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1">
+                Bắt đầu miễn phí
+              </button>
+            </Link>
+            <Link to={ROUTES.EXPLORE}>
+              <button className="w-full sm:w-auto px-8 h-14 bg-white text-zinc-900 border border-zinc-200 font-bold rounded-2xl hover:bg-zinc-50 transition-all shadow-sm hover:shadow-md">
+                Khám phá tính năng
+              </button>
+            </Link>
           </div>
-        </div>
+        </motion.div>
 
-        {/* Right Content */}
-        <div className="flex-1 relative animate-in slide-in-from-right duration-700">
-          <div className="relative z-10 rounded-2xl shadow-2xl overflow-hidden border border-gray-100 bg-white">
-            <img 
-              src="/imglist/classnotes-template.webp" 
-              alt="MoreNote Editor Template" 
-              className="w-full h-auto transform hover:scale-105 transition-transform duration-500"
-            />
+        {/* Floating Mockup */}
+        <motion.div
+          initial={{ opacity: 0, y: 80 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.3 }}
+          className="mt-20 relative max-w-5xl mx-auto group"
+        >
+          <div className="relative rounded-[2rem] bg-zinc-100/50 p-2 border border-zinc-200/50 shadow-2xl backdrop-blur-sm">
+             <div className="aspect-[16/10] rounded-[1.5rem] bg-white border border-zinc-200 shadow-sm overflow-hidden relative">
+                <img src="/imglist/user-onboarding-redesign.webp" alt="MoreNote Interface" className="w-full h-full object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-t from-white/20 to-transparent"></div>
+             </div>
           </div>
-          {/* Decorative Elements */}
-          <div className="absolute -top-10 -right-10 w-40 h-40 bg-blue-50 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
-          <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-purple-50 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

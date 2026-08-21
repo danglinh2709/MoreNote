@@ -7,9 +7,13 @@ import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
 import Introduction from "@/components/features/landing/Introduction/Introduction";
-import Benefit from "@/components/features/landing/Benefit/Benefit";
-import IntroFeature from "@/components/features/landing/IntroFeature/IntroFeature";
 import Customer from "@/components/features/landing/Customer/Customer";
+import IntroFeature from "@/components/features/landing/IntroFeature/IntroFeature";
+import UseCases from "@/components/features/landing/UseCases/UseCases";
+import DeepDiveFeatures from "@/components/features/landing/DeepDiveFeatures/DeepDiveFeatures";
+import Integrations from "@/components/features/landing/Integrations/Integrations";
+import Testimonials from "@/components/features/landing/Testimonials/Testimonials";
+import FAQ from "@/components/features/landing/FAQ/FAQ";
 import Privacy from "@/components/features/landing/Privacy/Privacy";
 import IntroADD from "@/components/features/landing/IntroADD/IntroADD";
 
@@ -31,16 +35,21 @@ import TemplatesView from "@/pages/Dashboard/views/TemplatesView";
 import SharedView from "@/pages/Dashboard/views/SharedView";
 import SpacesView from "@/pages/Dashboard/views/SpacesView";
 import MoreView from "@/pages/Dashboard/views/MoreView";
+
 const HomePage: React.FC = () => {
   return (
     <>
       <Header />
       <main>
         <Introduction />
-        <Benefit />
-        <Privacy />
-        <IntroFeature />
         <Customer />
+        <IntroFeature />
+        <UseCases />
+        <DeepDiveFeatures />
+        <Integrations />
+        <Testimonials />
+        <FAQ />
+        <Privacy />
         <IntroADD />
       </main>
       <Footer />
