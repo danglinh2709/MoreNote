@@ -324,20 +324,8 @@ const FilesArea: React.FC<FilesAreaProps> = ({
             <p className="text-center text-sm text-gray-400 py-12">Loading…</p>
           ) : sorted.length === 0 ? (
             <div className="flex flex-col items-center justify-center py-16 px-6 text-center space-y-4">
-              <div className="w-28 h-28 relative">
-                <div className="absolute top-0 left-2 w-16 h-20 bg-yellow-300 rounded-xl rotate-[-8deg] shadow-lg flex items-center justify-center">
-                  <div className="space-y-1">
-                    <div className="w-8 h-1 bg-yellow-500 rounded" />
-                    <div className="w-6 h-1 bg-yellow-500 rounded" />
-                    <div className="w-8 h-1 bg-yellow-500 rounded" />
-                  </div>
-                </div>
-                <div className="absolute top-4 left-10 w-14 h-18 bg-purple-200 rounded-xl rotate-[5deg] shadow-lg flex items-center justify-center">
-                  <Paperclip
-                    size={24}
-                    className="text-purple-400 rotate-[-20deg]"
-                  />
-                </div>
+              <div className="w-16 h-16 bg-gray-50 rounded-full flex items-center justify-center mb-2">
+                <Paperclip size={24} className="text-gray-300" />
               </div>
               <p className="text-sm font-bold text-gray-900">
                 All attachments across your notes
@@ -354,9 +342,9 @@ const FilesArea: React.FC<FilesAreaProps> = ({
               {sorted.map((file) => (
                 <div
                   key={file.id}
-                  className={`w-full text-left px-5 py-3 flex items-center space-x-3 hover:bg-gray-50 transition-all group ${
+                  className={`w-full text-left px-6 py-2.5 flex items-center space-x-3 hover:bg-gray-50 transition-colors group ${
                     selectedFile?.id === file.id
-                      ? "bg-blue-50/50 border-l-2 border-blue-500"
+                      ? "bg-gray-50"
                       : ""
                   }`}
                 >
@@ -431,7 +419,7 @@ const FilesArea: React.FC<FilesAreaProps> = ({
                 <button
                   type="button"
                   onClick={() => onOpenNote(selectedFile.noteId)}
-                  className="px-4 py-2 text-sm font-bold text-[#00a82d] border border-[#00a82d] rounded-full hover:bg-green-50"
+                  className="px-4 py-1.5 text-sm font-medium text-white bg-gray-900 rounded-md hover:bg-black transition-colors"
                 >
                   Open note
                 </button>
@@ -439,14 +427,14 @@ const FilesArea: React.FC<FilesAreaProps> = ({
               <button
                 type="button"
                 onClick={() => void handleDownload(selectedFile)}
-                className="px-4 py-2 text-sm font-bold text-gray-700 border border-gray-200 rounded-full hover:bg-white"
+                className="px-4 py-1.5 text-sm font-medium text-gray-700 bg-gray-100 rounded-md hover:bg-gray-200 transition-colors"
               >
                 Download
               </button>
               <button
                 type="button"
                 onClick={() => void handleDelete(selectedFile.id)}
-                className="px-4 py-2 text-sm font-bold text-red-500 border border-red-200 rounded-full hover:bg-red-50"
+                className="px-4 py-1.5 text-sm font-medium text-red-600 bg-red-50 rounded-md hover:bg-red-100 transition-colors"
               >
                 <Trash2 size={14} className="inline mr-1" />
                 Delete

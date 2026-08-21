@@ -27,8 +27,9 @@ import TasksRouteView from "@/pages/Dashboard/views/TasksRouteView";
 import FilesRouteView from "@/pages/Dashboard/views/FilesRouteView";
 import CalendarRouteView from "@/pages/Dashboard/views/CalendarRouteView";
 import TemplatesView from "@/pages/Dashboard/views/TemplatesView";
-import PlaceholderView from "@/pages/Dashboard/views/PlaceholderView";
-
+import SharedView from "@/pages/Dashboard/views/SharedView";
+import SpacesView from "@/pages/Dashboard/views/SpacesView";
+import MoreView from "@/pages/Dashboard/views/MoreView";
 const HomePage: React.FC = () => {
   return (
     <>
@@ -77,9 +78,9 @@ const AppRouter: React.FC = () => {
         <Route path="files" element={<FilesRouteView />} />
         <Route path="calendar" element={<CalendarRouteView />} />
         <Route path="templates" element={<TemplatesView />} />
-        <Route path="shared" element={<PlaceholderView title="Shared with me" />} />
-        <Route path="spaces" element={<PlaceholderView title="Spaces" />} />
-        <Route path="more" element={<PlaceholderView title="More" />} />
+        <Route path="shared" element={<SharedView />} />
+        <Route path="spaces" element={<SpacesView />} />
+        <Route path="more" element={<MoreView />} />
       </Route>
 
       <Route path="*" element={<Navigate to={ROUTES.HOME} replace />} />

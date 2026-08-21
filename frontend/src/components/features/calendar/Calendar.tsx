@@ -68,7 +68,7 @@ const Calendar: React.FC = () => {
   });
 
   return (
-    <div className="flex flex-col md:flex-row min-h-[600px] bg-white rounded-[2.5rem] border border-gray-100 shadow-xl overflow-hidden font-sans">
+    <div className="flex flex-col md:flex-row w-full h-full bg-white overflow-hidden font-sans border-t border-gray-100">
       <CalendarSidebar
         selectedDate={selectedDate}
         onDateClick={handleDateClick}
@@ -103,7 +103,7 @@ const Calendar: React.FC = () => {
               ))}
             </div>
             <button
-              className="bg-gray-900 hover:bg-black text-white px-8 py-3 rounded-full font-bold shadow-lg shadow-gray-200 transition-all active:scale-95 flex items-center space-x-2"
+              className="bg-gray-900 hover:bg-black text-white px-6 py-2 rounded-md font-medium transition-colors flex items-center space-x-2"
               onClick={() => setShowEventPopup(true)}
             >
               <i className="fa-solid fa-plus text-xs"></i>
