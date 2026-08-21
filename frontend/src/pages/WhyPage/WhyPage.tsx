@@ -8,7 +8,7 @@ import EnterpriseCTA from "@/components/features/enterprise/EnterpriseCTA";
 
 const WhyPage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white font-sans">
       <Header />
       <main>
         <WhyHero />

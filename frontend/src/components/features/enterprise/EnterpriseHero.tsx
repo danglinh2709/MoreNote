@@ -38,7 +38,7 @@ const EnterpriseHero: React.FC = () => {
           <div className="aspect-[16/9] rounded-3xl bg-zinc-50 border border-zinc-200 shadow-2xl overflow-hidden relative">
              {/* Mockup Dashboard Image placeholder */}
              <div className="absolute inset-0 bg-gradient-to-br from-zinc-100 to-white flex items-center justify-center">
-                <i className="fa-solid fa-users-viewfinder text-6xl text-zinc-300"></i>
+                <img src="/imglist/collaboration.webp" alt="Dashboard Mockup" className="w-full h-full object-cover" />
              </div>
              {/* UI overlay mockups */}
              <div className="absolute top-4 left-4 right-4 h-14 bg-white/80 backdrop-blur-md rounded-2xl border border-zinc-200 shadow-sm flex items-center px-4">

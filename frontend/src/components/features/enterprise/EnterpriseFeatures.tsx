@@ -6,6 +6,7 @@ const features = [
     title: "Không gian làm việc chung thông minh",
     description: "Tạo các Không gian (Spaces) riêng biệt cho từng phòng ban hoặc dự án. Mọi tài liệu, ghi chú, và ý tưởng đều được tập trung tại một nơi, giúp cả nhóm luôn nắm bắt thông tin nhanh chóng mà không cần chuyển đổi ứng dụng.",
     icon: "fa-solid fa-users-viewfinder",
+    image: "/imglist/aN_2OJ5xUNkB1dRX_feature-share.avif",
     color: "text-blue-600",
     bgColor: "bg-blue-50",
     points: ["Thư mục dùng chung an toàn", "Bình luận và phản hồi theo thời gian thực", "Kiểm soát phiên bản lịch sử"]
@@ -14,6 +15,7 @@ const features = [
     title: "Tìm kiếm mọi thứ với AI",
     description: "Bộ não thứ hai của doanh nghiệp bạn. Trợ lý AI của MoreNote có khả năng đọc hiểu ngữ cảnh, tìm kiếm nội dung bên trong file đính kèm, hình ảnh, và thậm chí cả chữ viết tay, trả về kết quả trong tíc tắc.",
     icon: "fa-solid fa-wand-magic-sparkles",
+    image: "/imglist/aONj4J5xUNkB1jZ9_feature-search.avif",
     color: "text-purple-600",
     bgColor: "bg-purple-50",
     points: ["Phân tích văn bản bằng AI", "Trích xuất thông tin tự động", "Gợi ý liên kết tài liệu thông minh"]
@@ -22,6 +24,7 @@ const features = [
     title: "Bảo mật cấp Doanh nghiệp",
     description: "Dữ liệu của công ty bạn là vô giá. Chúng tôi cung cấp các tính năng bảo mật hàng đầu: Đăng nhập một lần (SSO), Quản lý phân quyền chi tiết (RBAC), và mã hóa dữ liệu đầu cuối để bạn hoàn toàn yên tâm.",
     icon: "fa-solid fa-shield-halved",
+    image: "/imglist/security.webp",
     color: "text-emerald-600",
     bgColor: "bg-emerald-50",
     points: ["Mã hóa AES-256", "Chứng nhận SOC2 & GDPR", "Quản lý thiết bị từ xa"]
@@ -69,8 +72,7 @@ const EnterpriseFeatures: React.FC = () => {
               className="flex-1 w-full"
             >
               <div className="aspect-square md:aspect-[4/3] rounded-[2.5rem] bg-zinc-50 border border-zinc-200 shadow-2xl relative overflow-hidden flex items-center justify-center">
-                 <div className="absolute inset-0 opacity-40 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-zinc-200 via-transparent to-transparent"></div>
-                 <i className={`${feature.icon} text-9xl text-zinc-200 drop-shadow-sm`}></i>
+                 <img src={feature.image} alt={feature.title} className="w-full h-full object-cover" />
               </div>
             </motion.div>
           </div>
