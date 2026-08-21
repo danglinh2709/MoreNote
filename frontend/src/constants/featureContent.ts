@@ -9,6 +9,21 @@ export interface FeatureData {
     title: string;
     description: string;
   }[];
+  detailedSections?: {
+    title: string;
+    description: string;
+    imagePosition: "left" | "right";
+    iconClass: string;
+  }[];
+  testimonial?: {
+    quote: string;
+    author: string;
+    role: string;
+  };
+  faq?: {
+    question: string;
+    answer: string;
+  }[];
 }
 
 export const featureContent: Record<string, FeatureData> = {
@@ -22,6 +37,29 @@ export const featureContent: Record<string, FeatureData> = {
       { iconClass: "fa-solid fa-bolt", title: "Tốc độ chớp nhoáng", description: "Ghi chú tức thì. Ý tưởng của bạn được lưu trữ an toàn trước khi bạn kịp quên." },
       { iconClass: "fa-solid fa-text-height", title: "Định dạng phong phú", description: "Hỗ trợ Markdown, chèn ảnh, bảng biểu và định dạng code chuyên nghiệp." },
       { iconClass: "fa-solid fa-cloud-arrow-up", title: "Đồng bộ đa nền tảng", description: "Làm việc trên điện thoại, máy tính bảng và web một cách liền mạch." }
+    ],
+    detailedSections: [
+      {
+        title: "Trải nghiệm viết không rào cản",
+        description: "Giao diện tối giản loại bỏ mọi sự phân tâm. Tính năng tự động lưu (auto-save) chạy ngầm đảm bảo bạn không bao giờ mất đi dù chỉ một dấu phẩy. Hỗ trợ đầy đủ phím tắt để bạn không cần rời tay khỏi bàn phím.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-keyboard"
+      },
+      {
+        title: "Định dạng nâng cao với Slash Menu",
+        description: "Gõ '/' để mở menu quyền năng. Chèn heading, checkbox, code block, video YouTube, hoặc bảng tính chỉ trong 1 giây mà không cần dùng chuột. Mọi thứ được thiết kế để theo kịp tốc độ suy nghĩ của bạn.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-bolt-lightning"
+      }
+    ],
+    testimonial: {
+      quote: "Từ khi chuyển sang dùng tính năng Ghi chú của MoreNote, năng suất của tôi đã tăng gấp đôi. Nó siêu nhanh và giao diện vô cùng tinh tế, giống như một tờ giấy trắng thông minh vậy.",
+      author: "Nguyễn Hải Đăng",
+      role: "Software Engineer"
+    },
+    faq: [
+      { question: "Tôi có thể sử dụng Ghi chú khi không có Internet (Offline) không?", answer: "Có, hệ thống lưu trữ đệm sẽ tự động lưu bài viết của bạn trên thiết bị. Ngay khi có mạng trở lại, mọi thứ sẽ đồng bộ mượt mà." },
+      { question: "Tôi có thể xuất ghi chú ra file PDF không?", answer: "Chắc chắn rồi. Bạn có thể xuất bất kỳ ghi chú nào ra các định dạng PDF, Markdown hoặc HTML chỉ với 2 click." }
     ]
   },
   "tu-to-chuc": {
@@ -34,7 +72,26 @@ export const featureContent: Record<string, FeatureData> = {
       { iconClass: "fa-solid fa-folder-tree", title: "Thư mục lồng nhau", description: "Tổ chức không giới hạn số tầng thư mục, linh hoạt theo luồng công việc." },
       { iconClass: "fa-solid fa-tags", title: "Hệ thống Tag thông minh", description: "Gắn thẻ màu sắc để phân loại và truy xuất thông tin chéo dễ dàng." },
       { iconClass: "fa-solid fa-link", title: "Backlinks", description: "Kết nối các ghi chú liên quan với nhau để tạo ra một mạng lưới kiến thức (Zettelkasten)." }
-    ]
+    ],
+    detailedSections: [
+      {
+        title: "Cấu trúc không giới hạn",
+        description: "Bất kể bạn đang quản lý 10 hay 10,000 ghi chú, hệ thống cây thư mục dạng lồng nhau (Nested folders) giúp bạn dễ dàng nhóm và thu gọn các chủ đề. Kéo và thả để sắp xếp lại mọi thứ trong tích tắc.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-layer-group"
+      },
+      {
+        title: "Khám phá mối liên hệ tiềm ẩn",
+        description: "Tính năng Backlinks và Mạng lưới kiến thức (Knowledge Graph) giúp bạn nhìn thấy sự liên kết giữa các ý tưởng mà bạn không hề nhận ra. Càng ghi chú nhiều, bộ não thứ hai của bạn càng trở nên thông minh.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-diagram-project"
+      }
+    ],
+    testimonial: {
+      quote: "Hệ thống Backlinks của MoreNote thực sự thay đổi cách tôi nghiên cứu. Tôi không còn phải vất vả nhớ xem mình đã lưu tài liệu ở thư mục nào nữa.",
+      author: "Trần Mai Anh",
+      role: "Nghiên cứu viên"
+    }
   },
   "nang-suat": {
     title: "Năng suất",
@@ -70,6 +127,24 @@ export const featureContent: Record<string, FeatureData> = {
       { iconClass: "fa-solid fa-pen-to-square", title: "Tự động viết tiếp", description: "Bí ý tưởng? Trợ lý AI sẽ gợi ý và viết tiếp đoạn văn bạn đang bỏ dở." },
       { iconClass: "fa-solid fa-compress", title: "Tóm tắt thông minh", description: "Đọc các tài liệu dài hàng chục trang và trích xuất ý chính chỉ trong 1 click." },
       { iconClass: "fa-solid fa-language", title: "Dịch thuật tức thì", description: "Dịch tài liệu sang hơn 50 ngôn ngữ mà không làm mất định dạng." }
+    ],
+    detailedSections: [
+      {
+        title: "Brainstorming vô tận",
+        description: "Khi đối mặt với trang giấy trắng, hãy để AI tạo dàn ý, đề xuất tiêu đề, hoặc lập danh sách ưu nhược điểm cho bất kỳ chủ đề nào bạn đưa ra. Khai phá sức sáng tạo mạnh mẽ với công cụ Prompts có sẵn.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-brain"
+      },
+      {
+        title: "Sửa lỗi và trau chuốt câu từ",
+        description: "Không chỉ phát hiện lỗi chính tả và ngữ pháp, AI còn giúp bạn viết lại câu theo nhiều tông giọng khác nhau: chuyên nghiệp để gửi email cho đối tác, hay thân thiện, tự nhiên để đăng lên mạng xã hội.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-highlighter"
+      }
+    ],
+    faq: [
+      { question: "Tính năng AI có hỗ trợ Tiếng Việt tốt không?", answer: "Hệ thống AI của chúng tôi được huấn luyện đặc biệt trên lượng dữ liệu Tiếng Việt khổng lồ, đảm bảo câu văn mượt mà, đúng ngữ pháp và ngữ cảnh văn hóa." },
+      { question: "Dữ liệu của tôi có bị dùng để huấn luyện AI không?", answer: "Tuyệt đối không. Quyền riêng tư của bạn là ưu tiên số 1. Dữ liệu tài liệu của bạn không bao giờ được gửi lại để huấn luyện mô hình AI học máy." }
     ]
   },
   "su-hop-tac": {

@@ -110,6 +110,116 @@ const FeaturePage: React.FC = () => {
             </div>
           </div>
         </section>
+
+        {/* Detailed Sections (Zig-Zag Layout) */}
+        {content?.detailedSections && content.detailedSections.length > 0 && (
+          <section className="py-24 bg-white">
+            <div className="container mx-auto px-4 max-w-6xl space-y-32">
+              {content.detailedSections.map((section, idx) => (
+                <div key={idx} className={`flex flex-col gap-16 items-center ${section.imagePosition === 'right' ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
+                  <div className="w-full md:w-1/2 space-y-6">
+                    <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 shadow-sm ${colorClass}`}>
+                      <i className={`${section.iconClass} text-2xl`}></i>
+                    </div>
+                    <h3 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                      {section.title}
+                    </h3>
+                    <p className="text-xl text-gray-600 leading-relaxed">
+                      {section.description}
+                    </p>
+                  </div>
+                  <div className="w-full md:w-1/2">
+                    <div className="aspect-[4/3] rounded-3xl bg-gray-50 border border-gray-100 shadow-xl overflow-hidden relative group">
+                       <div className="absolute inset-0 bg-gradient-to-tr from-gray-100 to-gray-50 opacity-50"></div>
+                       {/* Abstract placeholder visual */}
+                       <div className="absolute inset-10 bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+                          <div className="w-1/3 h-4 bg-gray-200 rounded mb-6"></div>
+                          <div className="space-y-3">
+                            <div className="w-full h-3 bg-gray-100 rounded"></div>
+                            <div className="w-5/6 h-3 bg-gray-100 rounded"></div>
+                            <div className="w-4/6 h-3 bg-gray-100 rounded"></div>
+                          </div>
+                          <div className="mt-8 flex gap-4">
+                             <div className="w-12 h-12 bg-blue-50 rounded-xl"></div>
+                             <div className="w-12 h-12 bg-green-50 rounded-xl"></div>
+                          </div>
+                       </div>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* Testimonial Section */}
+        {content?.testimonial && (
+          <section className="py-24 bg-gray-900 text-white">
+            <div className="container mx-auto px-4 text-center max-w-4xl">
+              <i className="fa-solid fa-quote-left text-5xl text-gray-700 mb-8"></i>
+              <blockquote className="text-2xl md:text-4xl font-medium leading-relaxed mb-12">
+                "{content.testimonial.quote}"
+              </blockquote>
+              <div className="flex flex-col items-center">
+                <div className="w-16 h-16 rounded-full bg-gray-700 mb-4 flex items-center justify-center text-xl font-bold">
+                  {content.testimonial.author.charAt(0)}
+                </div>
+                <div className="font-bold text-xl">{content.testimonial.author}</div>
+                <div className="text-gray-400">{content.testimonial.role}</div>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* FAQ Section */}
+        {content?.faq && content.faq.length > 0 && (
+          <section className="py-24 bg-white border-t border-gray-100">
+            <div className="container mx-auto px-4 max-w-3xl">
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-16">
+                Câu hỏi thường gặp
+              </h2>
+              <div className="space-y-6">
+                {content.faq.map((faq, idx) => (
+                  <div key={idx} className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-gray-200 transition-colors">
+                    <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-start gap-4">
+                      <i className="fa-solid fa-circle-question text-blue-600 mt-1"></i>
+                      {faq.question}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed pl-9">
+                      {faq.answer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* Call to Action */}
+        <section className="py-24 bg-blue-600 text-white">
+          <div className="container mx-auto px-4 text-center max-w-3xl space-y-8">
+            <h2 className="text-4xl md:text-5xl font-black leading-tight">
+              Sẵn sàng để bắt đầu?
+            </h2>
+            <p className="text-xl text-blue-100 leading-relaxed">
+              Trải nghiệm ngay tính năng {title} cùng hàng chục công cụ mạnh mẽ khác trên MoreNote. Đăng ký tài khoản miễn phí trọn đời.
+            </p>
+            <div className="pt-4 flex flex-col sm:flex-row justify-center gap-4">
+              <Link 
+                to="/registration" 
+                className="px-8 py-4 bg-white text-blue-600 rounded-full font-bold text-lg hover:bg-gray-50 transition-colors shadow-xl"
+              >
+                Đăng ký miễn phí
+              </Link>
+              <Link 
+                to="/plan" 
+                className="px-8 py-4 bg-transparent border-2 border-blue-400 text-white rounded-full font-bold text-lg hover:bg-blue-700 transition-colors"
+              >
+                Xem bảng giá
+              </Link>
+            </div>
+          </div>
+        </section>
       </main>
 
       <Footer />
