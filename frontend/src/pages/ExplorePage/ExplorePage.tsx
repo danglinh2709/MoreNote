@@ -17,7 +17,7 @@ const ExplorePage: React.FC = () => {
       
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="bg-white py-24 md:py-32 border-b border-gray-100">
+        <section className="bg-white pt-12 pb-16 md:pt-16 md:pb-24 border-b border-gray-100">
           <div className="container mx-auto px-4 text-center max-w-4xl space-y-8">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
