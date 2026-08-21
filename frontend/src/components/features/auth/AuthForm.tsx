@@ -30,12 +30,12 @@ const AuthForm: React.FC<AuthFormProps> = ({
   submitLabel,
 }) => {
   return (
-    <div className="flex flex-col space-y-6 w-full max-w-sm font-sans">
+    <div className="flex flex-col space-y-6 w-full max-w-sm font-sans mx-auto">
       <div className="space-y-4">
         <Input
           label="Email Address"
           type="email"
-          placeholder="Enter address"
+          placeholder="you@example.com"
           value={email}
           onChange={onEmailChange}
           disabled={disableEmail !== undefined ? disableEmail : step === 2}
@@ -47,17 +47,17 @@ const AuthForm: React.FC<AuthFormProps> = ({
             disabled={!isValid}
             onClick={onContinue}
           >
-            Continue
+            Continue with Email
           </Button>
         )}
       </div>
 
       {step === 2 && showPasswordField && (
-        <div className="space-y-4 animate-in fade-in slide-in-from-top-2 duration-300">
+        <div className="space-y-4 animate-in fade-in slide-in-from-top-4 duration-500 ease-out fill-mode-both">
           <Input
             label="Password"
             type="password"
-            placeholder="Enter password"
+            placeholder="Enter your password"
             value={password}
             onChange={onPasswordChange}
             autoFocus
@@ -76,29 +76,29 @@ const AuthForm: React.FC<AuthFormProps> = ({
         <div className="absolute inset-0 flex items-center">
           <div className="w-full border-t border-gray-100"></div>
         </div>
-        <span className="relative px-4 bg-white text-gray-400 text-[10px] font-black uppercase tracking-widest leading-none">or</span>
+        <span className="relative px-4 bg-white text-gray-400 text-[10px] font-black uppercase tracking-widest leading-none">or continue with</span>
       </div>
 
-      <div className="space-y-3">
+      <div className="grid grid-cols-2 gap-4">
         <Button 
           variant="outline" 
           className="w-full"
-          leftIcon={<img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/pwa/google.svg" className="w-5 h-5" alt="Google" />}
+          leftIcon={<img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/pwa/google.svg" className="w-5 h-5 mr-1" alt="Google" />}
         >
-          Continue with Google
+          Google
         </Button>
         <Button 
           variant="outline" 
           className="w-full"
-          leftIcon={<i className="fa-brands fa-apple text-xl"></i>}
+          leftIcon={<i className="fa-brands fa-apple text-xl mr-1"></i>}
         >
-          Continue with Apple
+          Apple
         </Button>
       </div>
 
       <p className="text-[10px] text-gray-400 text-center leading-relaxed pt-6 font-bold uppercase tracking-wider">
-        By creating an account, you agree to our{" "}
-        <a href="#" className="text-blue-600 hover:underline">Terms</a> and <a href="#" className="text-blue-600 hover:underline">Privacy</a>.
+        By continuing, you agree to our{" "}
+        <a href="#" className="text-gray-900 hover:underline">Terms</a> and <a href="#" className="text-gray-900 hover:underline">Privacy</a>.
       </p>
     </div>
   );

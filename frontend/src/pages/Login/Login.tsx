@@ -7,6 +7,7 @@ import { ROUTES } from "@/constants/routes";
 const Login: React.FC = () => {
   const [email, setEmail] = useState("");
   const [isValid, setIsValid] = useState(false);
+  const [step, setStep] = useState(1);
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
 
@@ -15,6 +16,10 @@ const Login: React.FC = () => {
     setEmail(value);
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     setIsValid(emailRegex.test(value));
+  };
+
+  const handleContinue = () => {
+    if (isValid) setStep(2);
   };
 
   const handleLogin = async () => {
@@ -39,61 +44,71 @@ const Login: React.FC = () => {
   };
 
   return (
-    <section className="min-h-screen flex flex-col items-center justify-center px-4 bg-gray-50 font-sans">
-      <div className="w-full max-w-sm space-y-10 bg-white p-10 rounded-3xl shadow-xl shadow-gray-200/50 border border-gray-100">
-        <div className="flex flex-col items-center space-y-8">
-          <Link to={ROUTES.HOME}>
-            <img
-              src="/imglist/MoreNOTE (2).png"
-              alt="Logo"
-              className="h-16 w-auto"
-            />
+    <section className="min-h-screen flex font-sans bg-white">
+      {/* Left Column - Form */}
+      <div className="flex-1 flex flex-col justify-center px-8 sm:px-12 relative">
+        <Link to={ROUTES.HOME} className="absolute top-8 left-8 text-gray-400 hover:text-gray-900 transition-colors flex items-center gap-2 font-bold text-sm uppercase tracking-wider">
+          <i className="fa-solid fa-arrow-left"></i> Home
+        </Link>
+
+        <div className="w-full max-w-sm mx-auto space-y-12">
+          <Link to={ROUTES.HOME} className="inline-block">
+            <img src="/imglist/MoreNOTE (2).png" alt="MoreNote Logo" className="h-10 w-auto" />
           </Link>
 
-          <div className="text-center space-y-2">
-            <h1 className="text-3xl font-extrabold text-gray-900">Sign in</h1>
+          <div className="space-y-4">
+            <h1 className="text-4xl font-extrabold text-gray-900 tracking-tight">
+              Welcome back
+            </h1>
             <p className="text-gray-500 font-medium">
-              to continue to your MoreNote account.
+              Enter your details to sign in to your account.
             </p>
           </div>
-        </div>
 
-        <AuthForm
-          email={email}
-          onEmailChange={handleEmailChange}
-          isValid={isValid}
-          step={2}
-          password={password}
-          onPasswordChange={(e) => setPassword(e.target.value)}
-          onSubmit={handleLogin}
-          submitLabel="Login"
-          showPasswordField={true}
-          disableEmail={false}
-        />
+          <AuthForm
+            email={email}
+            onEmailChange={handleEmailChange}
+            isValid={isValid}
+            step={step}
+            onContinue={handleContinue}
+            password={password}
+            onPasswordChange={(e) => setPassword(e.target.value)}
+            onSubmit={handleLogin}
+            submitLabel="Sign In"
+            showPasswordField={true}
+          />
 
-        <div className="text-center">
-          <p className="text-gray-600 font-medium">
+          <p className="text-center text-gray-600 font-medium pt-4">
             Don't have an account?{" "}
-            <Link
-              to={ROUTES.REGISTRATION}
-              className="text-blue-600 font-bold hover:underline"
-            >
-              Create one
+            <Link to={ROUTES.REGISTRATION} className="text-blue-600 hover:text-blue-700 font-bold transition-colors">
+              Sign up
             </Link>
           </p>
         </div>
       </div>
 
-      <div className="mt-12 flex items-center space-x-6 text-sm text-gray-400 font-medium">
-        <Link to={ROUTES.HOME} className="hover:text-blue-600">
-          Help
-        </Link>
-        <Link to={ROUTES.HOME} className="hover:text-blue-600">
-          Privacy
-        </Link>
-        <Link to={ROUTES.HOME} className="hover:text-blue-600">
-          Terms
-        </Link>
+      {/* Right Column - Visual */}
+      <div className="hidden lg:flex flex-1 bg-gray-900 flex-col items-center justify-center text-white relative overflow-hidden">
+        {/* Dynamic Mesh/Glow Background */}
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/30 rounded-full blur-[100px] animate-pulse"></div>
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-[100px] animate-pulse delay-1000"></div>
+
+        <div className="relative z-10 text-center space-y-8 max-w-xl px-12">
+          <div className="w-20 h-20 bg-white/10 backdrop-blur-md rounded-3xl mx-auto flex items-center justify-center border border-white/20 shadow-2xl">
+            <i className="fa-solid fa-bolt text-4xl text-blue-400"></i>
+          </div>
+          <h2 className="text-5xl font-bold leading-tight">
+            Pick up where you left off.
+          </h2>
+          <p className="text-xl text-gray-400 font-medium leading-relaxed">
+            Access your notes, tasks, and team collaborations from anywhere, at any time.
+          </p>
+        </div>
+
+        {/* Abstract floating UI elements */}
+        <div className="absolute bottom-0 right-10 translate-y-1/2 w-80 h-80 bg-white/5 backdrop-blur-3xl rounded-full border border-white/10 flex items-center justify-center">
+           <div className="w-60 h-60 border border-white/5 rounded-full"></div>
+        </div>
       </div>
     </section>
   );
