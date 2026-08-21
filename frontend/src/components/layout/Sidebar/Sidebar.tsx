@@ -124,25 +124,25 @@ const Sidebar: React.FC<SidebarProps> = ({
         type="button"
         onClick={() => navigate(item.to)}
         className={`w-full flex items-center space-x-3 px-3 py-1.5 rounded-md transition-all text-sm font-medium ${
-          active ? "bg-[#333333] text-white font-bold" : "hover:bg-[#252525] hover:text-white"
+          active ? "bg-gray-200/50 text-gray-900 font-bold" : "hover:bg-gray-200/50 text-gray-600 hover:text-gray-900"
         }`}
       >
-        <Ico size={18} className={active ? "text-green-500" : accent} />
+        <Ico size={18} className={active ? "text-gray-900" : accent} />
         <span className="truncate">{item.label}</span>
       </button>
     );
   };
 
   return (
-    <aside className="w-64 h-screen bg-[#1a1a1a] text-[#999999] flex flex-col border-r border-[#2b2b2b] shrink-0 font-sans">
+    <aside className="w-64 h-screen bg-[#f7f7f5] text-gray-600 flex flex-col border-r border-gray-100 shrink-0 font-sans">
       <div className="p-4 space-y-4">
-        <div className="flex items-center space-x-2 bg-[#2b2b2b] rounded-md px-3 py-1.5 border border-transparent focus-within:border-green-500 transition-all">
-          <Search size={14} />
+        <div className="flex items-center space-x-2 bg-white rounded-md px-3 py-1.5 border border-gray-200 focus-within:border-gray-400 transition-all shadow-sm">
+          <Search size={14} className="text-gray-400" />
           <input
             type="text"
             placeholder="Search"
             onChange={(e) => onSearchChange?.(e.target.value)}
-            className="bg-transparent border-none outline-none text-sm w-full text-white placeholder-[#666]"
+            className="bg-transparent border-none outline-none text-sm w-full text-gray-900 placeholder-gray-400"
           />
         </div>
 
@@ -195,10 +195,10 @@ const Sidebar: React.FC<SidebarProps> = ({
             type="button"
             onClick={() => setShortcutsOpen((o) => !o)}
             className={`w-full flex items-center space-x-3 px-3 py-1.5 rounded-md transition-all text-sm font-medium ${
-              shortcutsOpen ? "bg-[#333333] text-white font-bold" : "hover:bg-[#252525] hover:text-white"
+              shortcutsOpen ? "bg-gray-200/50 text-gray-900 font-bold" : "hover:bg-gray-200/50 text-gray-600 hover:text-gray-900"
             }`}
           >
-            <Star size={18} className={shortcutsOpen ? "text-green-500" : ""} />
+            <Star size={18} className={shortcutsOpen ? "text-yellow-500" : ""} />
             <span className="flex-1 text-left truncate">Shortcuts</span>
             {shortcutsOpen ? <ChevronDown size={14} /> : <ChevronRight size={14} />}
           </button>
@@ -206,10 +206,10 @@ const Sidebar: React.FC<SidebarProps> = ({
           {shortcutsOpen && (
             <div className="mx-1 mt-1 mb-2 space-y-2">
               {shortcuts.length === 0 ? (
-                <div className="p-3 bg-[#252525] rounded-lg border border-[#333]">
-                  <p className="text-xs font-bold text-[#ccc] mb-1">Add your first shortcut</p>
-                  <p className="text-[11px] text-[#777] leading-relaxed">
-                    Click the <span className="text-[#999]">...</span> icon on a note, notebook, stack or tag to add it
+                <div className="p-3 bg-white rounded-lg border border-gray-200 shadow-sm">
+                  <p className="text-xs font-bold text-gray-800 mb-1">Add your first shortcut</p>
+                  <p className="text-[11px] text-gray-500 leading-relaxed">
+                    Click the <span className="text-gray-400">...</span> icon on a note, notebook, stack or tag to add it
                     here.
                   </p>
                 </div>
@@ -220,9 +220,9 @@ const Sidebar: React.FC<SidebarProps> = ({
                       <button
                         type="button"
                         onClick={() => goShortcut(s)}
-                        className="flex-1 text-left flex items-center space-x-2 px-2 py-1 text-[12px] text-[#aaa] hover:bg-[#333] hover:text-white rounded transition-all min-w-0"
+                        className="flex-1 text-left flex items-center space-x-2 px-2 py-1 text-[12px] text-gray-600 hover:bg-gray-200/50 hover:text-gray-900 rounded transition-all min-w-0"
                       >
-                        <FileText size={13} className="text-[#666] shrink-0" />
+                        <FileText size={13} className="text-gray-400 shrink-0" />
                         <span className="truncate">{s.targetName}</span>
                       </button>
                       <button
@@ -231,7 +231,7 @@ const Sidebar: React.FC<SidebarProps> = ({
                           e.stopPropagation();
                           void onRemoveShortcut(s.id);
                         }}
-                        className="opacity-0 group-hover:opacity-100 text-[#666] hover:text-red-400 p-1"
+                        className="opacity-0 group-hover:opacity-100 text-gray-400 hover:text-red-500 p-1"
                         aria-label="Remove shortcut"
                       >
                         <span className="text-xs">×</span>
@@ -243,15 +243,15 @@ const Sidebar: React.FC<SidebarProps> = ({
 
               {recentNotes.length > 0 && (
                 <div>
-                  <p className="text-[9px] font-bold text-[#555] uppercase tracking-widest mb-1 px-1">Recent Notes</p>
+                  <p className="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-1 px-1">Recent Notes</p>
                   {recentNotes.map((n) => (
                     <button
                       key={n.id}
                       type="button"
                       onClick={() => navigate(`${ROUTES.DASHBOARD_NOTES}?focus=${n.id}`)}
-                      className="w-full text-left flex items-center space-x-2 px-2 py-1 text-[12px] text-[#aaa] hover:bg-[#333] hover:text-white rounded transition-all"
+                      className="w-full text-left flex items-center space-x-2 px-2 py-1 text-[12px] text-gray-600 hover:bg-gray-200/50 hover:text-gray-900 rounded transition-all"
                     >
-                      <FileText size={13} className="text-[#666]" />
+                      <FileText size={13} className="text-gray-400" />
                       <span className="truncate">{n.title || "Untitled"}</span>
                     </button>
                   ))}
@@ -318,23 +318,23 @@ const Sidebar: React.FC<SidebarProps> = ({
           <span>Upgrade</span>
         </button>
 
-        <div className="flex items-center justify-between group border-t border-[#2b2b2b] pt-4">
+        <div className="flex items-center justify-between group border-t border-gray-200 pt-4">
           <button
             type="button"
             onClick={onSignOut}
-            className="flex items-center space-x-2 text-left min-w-0 flex-1 rounded-md hover:bg-[#252525] px-1 py-0.5 -mx-1"
+            className="flex items-center space-x-2 text-left min-w-0 flex-1 rounded-md hover:bg-gray-200/50 px-1 py-0.5 -mx-1"
           >
-            <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-[12px] text-white font-bold shrink-0">
+            <div className="w-8 h-8 rounded-full bg-gray-200 text-gray-600 flex items-center justify-center text-[12px] font-bold shrink-0 border border-gray-300">
               {(userLabel || "U").slice(0, 1).toUpperCase()}
             </div>
             <div className="flex flex-col min-w-0">
-              <span className="text-white text-xs font-bold truncate">{userLabel || "Account"}</span>
-              <span className="text-[#666] text-[10px]">Free · Sign out</span>
+              <span className="text-gray-900 text-xs font-bold truncate">{userLabel || "Account"}</span>
+              <span className="text-gray-500 text-[10px]">Free · Sign out</span>
             </div>
           </button>
-          <div className="flex items-center space-x-2 text-[#666] shrink-0">
-            <Bell size={16} className="hover:text-white transition-colors" />
-            <Settings size={16} className="hover:text-white transition-colors" />
+          <div className="flex items-center space-x-2 text-gray-400 shrink-0">
+            <Bell size={16} className="hover:text-gray-900 transition-colors cursor-pointer" />
+            <Settings size={16} className="hover:text-gray-900 transition-colors cursor-pointer" />
           </div>
         </div>
       </div>
@@ -359,14 +359,14 @@ const CollapsibleMenu = ({
 }) => (
   <div className="space-y-0.5">
     <div
-      className="group w-full flex items-center justify-between pr-2 hover:bg-[#252525] rounded-md transition-all cursor-pointer"
+      className="group w-full flex items-center justify-between pr-2 hover:bg-gray-200/50 rounded-md transition-all cursor-pointer text-gray-600"
       onClick={onToggle}
       onKeyDown={(e) => e.key === "Enter" && onToggle()}
       role="button"
       tabIndex={0}
     >
       <div className="flex items-center space-x-3 px-3 py-1.5 text-sm font-medium">
-        <span className="text-[#666]">{isExpanded ? <ChevronDown size={14} /> : <ChevronRight size={14} />}</span>
+        <span className="text-gray-400">{isExpanded ? <ChevronDown size={14} /> : <ChevronRight size={14} />}</span>
         <span>{icon}</span>
         <span>{label}</span>
       </div>
@@ -376,7 +376,7 @@ const CollapsibleMenu = ({
           e.stopPropagation();
           onAdd(e);
         }}
-        className="opacity-0 group-hover:opacity-100 p-1 hover:text-white transition-opacity"
+        className="opacity-0 group-hover:opacity-100 p-1 text-gray-400 hover:text-gray-900 transition-opacity"
       >
         <Plus size={14} />
       </button>
@@ -397,11 +397,11 @@ const SubMenuItem = ({
   <button
     type="button"
     onClick={onClick}
-    className={`w-full flex items-center space-x-2 px-3 py-1 text-sm rounded-md transition-all ${
-      active ? "bg-[#333333] text-white font-bold" : "hover:bg-[#252525] hover:text-white"
+    className={`w-full flex items-center space-x-2 px-3 py-1 text-sm rounded-md transition-all text-gray-600 ${
+      active ? "bg-gray-200/50 text-gray-900 font-bold" : "hover:bg-gray-200/50 hover:text-gray-900"
     }`}
   >
-    <FileText size={14} className={active ? "text-green-500" : "text-[#666]"} />
+    <FileText size={14} className={active ? "text-gray-900" : "text-gray-400"} />
     <span className="truncate">{label}</span>
   </button>
 );
