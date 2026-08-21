@@ -159,7 +159,7 @@ const NoteEditor: React.FC<NoteEditorProps> = ({
         </div>
       )}
       {/* Editor Header */}
-      <header className="flex items-center justify-between px-6 py-2 border-b border-gray-50 bg-white z-20">
+      <header className="flex items-center justify-between px-6 py-2 border-b border-transparent bg-white z-20">
         <div className="flex items-center space-x-4">
           <div className="flex items-center space-x-1 text-gray-400">
              <button className="p-1 hover:bg-gray-100 rounded transition-colors"><ChevronLeft size={16} /></button>
@@ -243,7 +243,7 @@ const NoteEditor: React.FC<NoteEditorProps> = ({
       </header>
 
       {/* Insert & Tool Bar */}
-      <div className="px-6 py-2 border-b border-gray-50 flex items-center justify-between bg-[#fafafa]">
+      <div className="px-6 py-2 border-b border-transparent flex items-center justify-between bg-white">
         <div className="flex items-center space-x-6 text-xs text-gray-500 font-medium">
            <button className="flex items-center space-x-1 hover:text-gray-900">
              <PlusCircle size={14} className="text-[#00a82d]" />
@@ -277,10 +277,10 @@ const NoteEditor: React.FC<NoteEditorProps> = ({
              onChange={(e) => setTitle(e.target.value)}
              placeholder="Title"
              readOnly={note.isInTrash}
-             className="w-full text-4xl font-bold border-none outline-none placeholder-gray-200 text-gray-900 disabled:opacity-60"
+             className="w-full text-4xl font-bold border-none outline-none placeholder-gray-300 text-gray-900 disabled:opacity-60 mb-6 bg-transparent"
            />
 
-           <div className={`rich-editor-container min-h-[100px] ${note.isInTrash ? "pointer-events-none opacity-60" : ""}`}>
+           <div className={`rich-editor-container min-h-[100px] [&_.ql-container]:border-none [&_.ql-toolbar]:border-none [&_.ql-toolbar]:bg-transparent ${note.isInTrash ? "pointer-events-none opacity-60" : ""}`}>
              <ReactQuill
                theme="snow"
                value={content}
