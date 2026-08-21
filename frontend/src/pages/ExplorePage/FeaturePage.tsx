@@ -3,18 +3,21 @@ import { useParams, Link } from "react-router-dom";
 import Header from "@/components/layout/Header/Header";
 import Footer from "@/components/layout/Footer/Footer";
 import { commonData } from "@/constants/commonData";
+import { featureContent } from "@/constants/featureContent";
 
 const FeaturePage: React.FC = () => {
   const { featureId } = useParams<{ featureId: string }>();
 
-  // Find the label for the current featureId from commonData
+  // Find the label for the current featureId from commonData (fallback)
   const featureLabel = useMemo(() => {
     for (const section of Object.values(commonData.header.dropdown)) {
-      const found = section.items.find(item => item.slug === featureId);
+      const found = section.items.find((item) => item.slug === featureId);
       if (found) return found.label;
     }
     return null;
   }, [featureId]);
+
+  const content = featureId ? featureContent[featureId] : null;
 
   if (!featureLabel) {
     return (
@@ -30,6 +33,17 @@ const FeaturePage: React.FC = () => {
     );
   }
 
+  const title = content?.title || featureLabel;
+  const headline = content?.heroHeadline || featureLabel;
+  const description = content?.heroDescription || `Nội dung giới thiệu chi tiết về ${featureLabel.toLowerCase()}. Dữ liệu đang được cập nhật để mang lại trải nghiệm tốt nhất cho bạn.`;
+  const iconClass = content?.iconClass || "fa-solid fa-image";
+  const colorClass = content?.colorClass || "bg-blue-50 text-blue-600";
+  const benefits = content?.benefits || [
+    { iconClass: "fa-solid fa-check", title: "Lợi ích 1", description: "Mô tả ngắn gọn về lợi ích 1 mà tính năng mang lại cho người dùng." },
+    { iconClass: "fa-solid fa-check", title: "Lợi ích 2", description: "Mô tả ngắn gọn về lợi ích 2 mà tính năng mang lại cho người dùng." },
+    { iconClass: "fa-solid fa-check", title: "Lợi ích 3", description: "Mô tả ngắn gọn về lợi ích 3 mà tính năng mang lại cho người dùng." }
+  ];
+
   return (
     <div className="min-h-screen flex flex-col bg-white font-sans">
       <Header />
@@ -43,10 +57,10 @@ const FeaturePage: React.FC = () => {
                 Khám phá
               </div>
               <h1 className="text-4xl md:text-6xl font-black text-gray-900 leading-tight">
-                {featureLabel}
+                {headline}
               </h1>
               <p className="text-xl text-gray-600 leading-relaxed">
-                Nội dung giới thiệu chi tiết về {featureLabel.toLowerCase()}. Dữ liệu đang được cập nhật để mang lại trải nghiệm tốt nhất cho bạn.
+                {description}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
                 <Link 
@@ -61,12 +75,15 @@ const FeaturePage: React.FC = () => {
               </div>
             </div>
             
-            <div className="w-full md:w-1/2">
-              {/* Image Placeholder */}
-              <div className="w-full aspect-[4/3] bg-gray-50 border-2 border-dashed border-gray-200 rounded-3xl flex flex-col items-center justify-center text-gray-400 p-8 text-center">
-                <i className="fa-solid fa-image text-5xl mb-4 opacity-50"></i>
-                <p className="font-medium">Hình ảnh minh họa cho {featureLabel}</p>
-                <p className="text-sm opacity-60 mt-2">(Đang cập nhật)</p>
+            <div className="w-full md:w-1/2 relative">
+              {/* Image Placeholder with proper icon */}
+              <div className="w-full aspect-[4/3] bg-gray-50 border-2 border-dashed border-gray-200 rounded-3xl flex flex-col items-center justify-center p-8 text-center relative overflow-hidden group">
+                <div className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full blur-3xl opacity-20 transition-all group-hover:scale-150 ${colorClass.split(" ")[0]}`}></div>
+                <div className={`w-24 h-24 rounded-2xl flex items-center justify-center shadow-sm mb-6 z-10 transition-transform group-hover:scale-110 ${colorClass}`}>
+                   <i className={`${iconClass} text-5xl`}></i>
+                </div>
+                <p className="font-bold text-gray-700 z-10 text-xl">{title}</p>
+                <p className="text-sm text-gray-500 mt-2 z-10">Mô phỏng giao diện minh họa</p>
               </div>
             </div>
           </div>
@@ -76,17 +93,17 @@ const FeaturePage: React.FC = () => {
         <section className="bg-stone-50 py-24 border-t border-gray-100">
           <div className="container mx-auto px-4 text-center max-w-4xl space-y-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
-              Tại sao chọn {featureLabel}?
+              Tại sao chọn {title}?
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {[1, 2, 3].map((num) => (
-                <div key={num} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left hover:shadow-md transition-shadow">
-                  <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-6">
-                    <i className="fa-solid fa-check text-xl"></i>
+              {benefits.map((b, idx) => (
+                <div key={idx} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm text-left hover:shadow-md transition-shadow group">
+                  <div className={`w-12 h-12 rounded-xl flex items-center justify-center mb-6 transition-transform group-hover:scale-110 ${colorClass}`}>
+                    <i className={`${b.iconClass} text-xl`}></i>
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">Lợi ích {num}</h3>
+                  <h3 className="text-xl font-bold text-gray-900 mb-3">{b.title}</h3>
                   <p className="text-gray-600 leading-relaxed">
-                    Mô tả ngắn gọn về lợi ích {num} mà {featureLabel.toLowerCase()} mang lại cho người dùng.
+                    {b.description}
                   </p>
                 </div>
               ))}
