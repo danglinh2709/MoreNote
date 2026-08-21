@@ -1,6 +1,7 @@
 import React from "react";
 import Button from "@/components/ui/Button";
 import Input from "@/components/ui/Input";
+import { motion, AnimatePresence } from "framer-motion";
 
 interface AuthFormProps {
   email: string;
@@ -29,9 +30,27 @@ const AuthForm: React.FC<AuthFormProps> = ({
   onSubmit,
   submitLabel,
 }) => {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    show: {
+      opacity: 1,
+      transition: { staggerChildren: 0.1 }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 20 },
+    show: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 300, damping: 24 } }
+  };
+
   return (
-    <div className="flex flex-col space-y-6 w-full max-w-sm font-sans mx-auto">
-      <div className="space-y-4">
+    <motion.div 
+      className="flex flex-col space-y-6 w-full max-w-sm font-sans mx-auto"
+      variants={containerVariants}
+      initial="hidden"
+      animate="show"
+    >
+      <motion.div variants={itemVariants} className="space-y-4">
         <Input
           label="Email Address"
           type="email"
@@ -39,68 +58,87 @@ const AuthForm: React.FC<AuthFormProps> = ({
           value={email}
           onChange={onEmailChange}
           disabled={disableEmail !== undefined ? disableEmail : step === 2}
+          className="w-full h-12 text-lg bg-gray-50/50 border-gray-200 focus:bg-white focus:ring-4 focus:ring-blue-600/10 focus:border-blue-500 transition-all rounded-xl"
         />
         
-        {step === 1 && (
-          <Button
-            className="w-full"
-            disabled={!isValid}
-            onClick={onContinue}
+        <AnimatePresence mode="popLayout">
+          {step === 1 && (
+            <motion.div
+              initial={{ opacity: 0, height: 0, marginTop: 0 }}
+              animate={{ opacity: 1, height: "auto", marginTop: 16 }}
+              exit={{ opacity: 0, height: 0, marginTop: 0 }}
+              transition={{ duration: 0.3, ease: "easeInOut" }}
+            >
+              <Button
+                className="w-full h-12 text-lg font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95"
+                disabled={!isValid}
+                onClick={onContinue}
+              >
+                Continue with Email
+              </Button>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </motion.div>
+
+      <AnimatePresence mode="popLayout">
+        {step === 2 && showPasswordField && (
+          <motion.div 
+            initial={{ opacity: 0, y: -20, height: 0 }}
+            animate={{ opacity: 1, y: 0, height: "auto" }}
+            exit={{ opacity: 0, y: -20, height: 0 }}
+            transition={{ type: "spring", stiffness: 300, damping: 25 }}
+            className="space-y-4 overflow-hidden"
           >
-            Continue with Email
-          </Button>
+            <Input
+              label="Password"
+              type="password"
+              placeholder="Enter your password"
+              value={password}
+              onChange={onPasswordChange}
+              autoFocus
+              className="w-full h-12 text-lg bg-gray-50/50 border-gray-200 focus:bg-white focus:ring-4 focus:ring-blue-600/10 focus:border-blue-500 transition-all rounded-xl"
+            />
+            <Button
+              className="w-full h-12 text-lg font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95"
+              disabled={password.length < 6}
+              onClick={onSubmit}
+            >
+              {submitLabel}
+            </Button>
+          </motion.div>
         )}
-      </div>
+      </AnimatePresence>
 
-      {step === 2 && showPasswordField && (
-        <div className="space-y-4 animate-in fade-in slide-in-from-top-4 duration-500 ease-out fill-mode-both">
-          <Input
-            label="Password"
-            type="password"
-            placeholder="Enter your password"
-            value={password}
-            onChange={onPasswordChange}
-            autoFocus
-          />
-          <Button
-            className="w-full"
-            disabled={password.length < 6}
-            onClick={onSubmit}
-          >
-            {submitLabel}
-          </Button>
-        </div>
-      )}
-
-      <div className="relative py-4 flex items-center justify-center">
+      <motion.div variants={itemVariants} className="relative py-4 flex items-center justify-center">
         <div className="absolute inset-0 flex items-center">
           <div className="w-full border-t border-gray-100"></div>
         </div>
         <span className="relative px-4 bg-white text-gray-400 text-[10px] font-black uppercase tracking-widest leading-none">or continue with</span>
-      </div>
+      </motion.div>
 
-      <div className="grid grid-cols-2 gap-4">
+      <motion.div variants={itemVariants} className="grid grid-cols-2 gap-4">
         <Button 
           variant="outline" 
-          className="w-full"
-          leftIcon={<img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/pwa/google.svg" className="w-5 h-5 mr-1" alt="Google" />}
+          className="w-full h-12 flex items-center justify-center border-gray-200/80 text-gray-700 hover:bg-gray-50 hover:border-gray-300 rounded-xl transition-all hover:-translate-y-0.5"
         >
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/pwa/google.svg" className="w-5 h-5 mr-2" alt="Google" />
           Google
         </Button>
         <Button 
           variant="outline" 
-          className="w-full"
-          leftIcon={<i className="fa-brands fa-apple text-xl mr-1"></i>}
+          className="w-full h-12 flex items-center justify-center border-gray-200/80 text-gray-700 hover:bg-gray-50 hover:border-gray-300 rounded-xl transition-all hover:-translate-y-0.5"
         >
+          <i className="fa-brands fa-apple text-xl mr-2"></i>
           Apple
         </Button>
-      </div>
+      </motion.div>
 
-      <p className="text-[10px] text-gray-400 text-center leading-relaxed pt-6 font-bold uppercase tracking-wider">
+      <motion.p variants={itemVariants} className="text-[10px] text-gray-400 text-center leading-relaxed pt-6 font-bold uppercase tracking-wider">
         By continuing, you agree to our{" "}
         <a href="#" className="text-gray-900 hover:underline">Terms</a> and <a href="#" className="text-gray-900 hover:underline">Privacy</a>.
-      </p>
-    </div>
+      </motion.p>
+    </motion.div>
   );
 };
 
