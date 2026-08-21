@@ -17,6 +17,7 @@ import Registration from "@/pages/Registration/Registration";
 import Login from "@/pages/Login/Login";
 import WhyPage from "@/pages/WhyPage/WhyPage";
 import ExplorePage from "@/pages/ExplorePage/ExplorePage";
+import FeaturePage from "@/pages/ExplorePage/FeaturePage";
 import PlanPage from "@/pages/PlanPage/PlanPage";
 import CompanyPage from "@/pages/CompanyPage/CompanyPage";
 import DashboardLayout from "@/pages/Dashboard/DashboardLayout";
@@ -53,6 +54,7 @@ const AppRouter: React.FC = () => {
       <Route path={ROUTES.HOME} element={<HomePage />} />
       <Route path={ROUTES.WHY} element={<WhyPage />} />
       <Route path={ROUTES.EXPLORE} element={<ExplorePage />} />
+      <Route path="/explore/:featureId" element={<FeaturePage />} />
       <Route path={ROUTES.PLAN} element={<PlanPage />} />
       <Route path={ROUTES.COMPANY} element={<CompanyPage />} />
       <Route path={ROUTES.REGISTRATION} element={<Registration />} />

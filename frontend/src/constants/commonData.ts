@@ -13,19 +13,44 @@ export const commonData: CommonData = {
     dropdown: {
       solutions: {
         title: "Giải pháp",
-        items: ["Ghi chú", "Tự tổ chức", "Năng suất", "Các đội"]
+        items: [
+          { label: "Ghi chú", slug: "ghi-chu" },
+          { label: "Tự tổ chức", slug: "tu-to-chuc" },
+          { label: "Năng suất", slug: "nang-suat" },
+          { label: "Các đội", slug: "cac-doi" }
+        ]
       },
       features: {
         title: "Đặc trưng",
-        items: ["Tính năng AI", "Sự hợp tác", "Web Clipper", "Tìm kiếm nâng cao", "Quét tài liệu", "Cá nhân hóa", "Nhiệm vụ", "Lịch"]
+        items: [
+          { label: "Tính năng AI", slug: "tinh-nang-ai" },
+          { label: "Sự hợp tác", slug: "su-hop-tac" },
+          { label: "Web Clipper", slug: "web-clipper" },
+          { label: "Tìm kiếm nâng cao", slug: "tim-kiem-nang-cao" },
+          { label: "Quét tài liệu", slug: "quet-tai-lieu" },
+          { label: "Cá nhân hóa", slug: "ca-nhan-hoa" },
+          { label: "Nhiệm vụ", slug: "nhiem-vu" },
+          { label: "Lịch", slug: "lich" }
+        ]
       },
       aiEcosystem: {
         title: "Hệ sinh thái AI",
-        items: ["Phiên âm AI", "Viết lại AI", "Chuyển văn bản thành giọng nói bằng AI", "Người ghi chép cuộc họp AI", "Biểu đồ AI", "Máy đồ AI"]
+        items: [
+          { label: "Phiên âm AI", slug: "phien-am-ai" },
+          { label: "Viết lại AI", slug: "viet-lai-ai" },
+          { label: "Chuyển văn bản thành giọng nói bằng AI", slug: "chuyen-van-ban-thanh-giong-noi-bang-ai" },
+          { label: "Người ghi chép cuộc họp AI", slug: "nguoi-ghi-chep-cuoc-hop-ai" },
+          { label: "Biểu đồ AI", slug: "bieu-do-ai" },
+          { label: "Máy dò AI", slug: "may-do-ai" }
+        ]
       },
       productivity: {
         title: "Năng suất hệ sinh thái",
-        items: ["Trình chỉnh sửa PDF", "Trình chuyển đổi PDF", "Sổ tay trực tuyến"]
+        items: [
+          { label: "Trình chỉnh sửa PDF", slug: "trinh-chinh-sua-pdf" },
+          { label: "Trình chuyển đổi PDF", slug: "trinh-chuyen-doi-pdf" },
+          { label: "Sổ tay trực tuyến", slug: "so-tay-truc-tuyen" }
+        ]
       }
     },
     modal: {

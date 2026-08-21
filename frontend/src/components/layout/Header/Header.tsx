@@ -42,20 +42,21 @@ const Header: React.FC = () => {
             </button>
 
             {openDown && (
-              <div className="absolute top-16 left-1/2 -translate-x-1/2 w-[600px] bg-white border border-gray-100 shadow-xl rounded-xl p-6 grid grid-cols-2 gap-8 animate-in fade-in slide-in-from-top-2 duration-200">
+              <div className="absolute top-16 left-1/2 -translate-x-1/2 w-[700px] bg-white border border-gray-100 shadow-xl rounded-2xl p-10 grid grid-cols-2 gap-x-16 gap-y-10 animate-in fade-in slide-in-from-top-2 duration-200">
                 {Object.entries(header.dropdown).map(([key, section]) => (
-                  <div key={key} className="space-y-3">
-                    <h3 className="text-sm font-bold text-gray-400 uppercase tracking-wider">
+                  <div key={key} className="space-y-4">
+                    <h3 className="text-sm font-bold text-gray-400 uppercase tracking-widest">
                       {section.title}
                     </h3>
-                    <ul className="space-y-2">
+                    <ul className="space-y-3">
                       {section.items.map((item, idx) => (
                         <li key={idx}>
                           <Link 
-                            to="/" 
-                            className="text-gray-600 hover:text-blue-600 transition-colors text-sm"
+                            to={`/explore/${item.slug}`} 
+                            className="text-gray-600 hover:text-blue-600 transition-colors text-base"
+                            onClick={() => setOpenDown(false)}
                           >
-                            {item}
+                            {item.label}
                           </Link>
                         </li>
                       ))}

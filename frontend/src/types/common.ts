@@ -1,6 +1,6 @@
 export interface NavItem {
   title: string;
-  items: string[];
+  items: { label: string; slug: string }[];
 }
 
 export interface HeaderData {
