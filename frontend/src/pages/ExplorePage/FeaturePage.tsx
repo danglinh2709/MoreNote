@@ -76,15 +76,22 @@ const FeaturePage: React.FC = () => {
             </div>
             
             <div className="w-full md:w-1/2 relative">
-              {/* Image Placeholder with proper icon */}
-              <div className="w-full aspect-[4/3] bg-gray-50 border-2 border-dashed border-gray-200 rounded-3xl flex flex-col items-center justify-center p-8 text-center relative overflow-hidden group">
-                <div className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full blur-3xl opacity-20 transition-all group-hover:scale-150 ${colorClass.split(" ")[0]}`}></div>
-                <div className={`w-24 h-24 rounded-2xl flex items-center justify-center shadow-sm mb-6 z-10 transition-transform group-hover:scale-110 ${colorClass}`}>
-                   <i className={`${iconClass} text-5xl`}></i>
+              {content?.heroImageUrl ? (
+                <div className="w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl relative group">
+                  <img src={content.heroImageUrl} alt={headline} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <div className="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent"></div>
                 </div>
-                <p className="font-bold text-gray-700 z-10 text-xl">{title}</p>
-                <p className="text-sm text-gray-500 mt-2 z-10">Mô phỏng giao diện minh họa</p>
-              </div>
+              ) : (
+                /* Image Placeholder with proper icon */
+                <div className="w-full aspect-[4/3] bg-gray-50 border-2 border-dashed border-gray-200 rounded-3xl flex flex-col items-center justify-center p-8 text-center relative overflow-hidden group">
+                  <div className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full blur-3xl opacity-20 transition-all group-hover:scale-150 ${colorClass.split(" ")[0]}`}></div>
+                  <div className={`w-24 h-24 rounded-2xl flex items-center justify-center shadow-sm mb-6 z-10 transition-transform group-hover:scale-110 ${colorClass}`}>
+                     <i className={`${iconClass} text-5xl`}></i>
+                  </div>
+                  <p className="font-bold text-gray-700 z-10 text-xl">{title}</p>
+                  <p className="text-sm text-gray-500 mt-2 z-10">Mô phỏng giao diện minh họa</p>
+                </div>
+              )}
             </div>
           </div>
         </section>
@@ -130,20 +137,26 @@ const FeaturePage: React.FC = () => {
                   </div>
                   <div className="w-full md:w-1/2">
                     <div className="aspect-[4/3] rounded-3xl bg-gray-50 border border-gray-100 shadow-xl overflow-hidden relative group">
-                       <div className="absolute inset-0 bg-gradient-to-tr from-gray-100 to-gray-50 opacity-50"></div>
-                       {/* Abstract placeholder visual */}
-                       <div className="absolute inset-10 bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
-                          <div className="w-1/3 h-4 bg-gray-200 rounded mb-6"></div>
-                          <div className="space-y-3">
-                            <div className="w-full h-3 bg-gray-100 rounded"></div>
-                            <div className="w-5/6 h-3 bg-gray-100 rounded"></div>
-                            <div className="w-4/6 h-3 bg-gray-100 rounded"></div>
-                          </div>
-                          <div className="mt-8 flex gap-4">
-                             <div className="w-12 h-12 bg-blue-50 rounded-xl"></div>
-                             <div className="w-12 h-12 bg-green-50 rounded-xl"></div>
-                          </div>
-                       </div>
+                       {section.imageUrl ? (
+                         <img src={section.imageUrl} alt={section.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+                       ) : (
+                         <>
+                           <div className="absolute inset-0 bg-gradient-to-tr from-gray-100 to-gray-50 opacity-50"></div>
+                           {/* Abstract placeholder visual */}
+                           <div className="absolute inset-10 bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+                              <div className="w-1/3 h-4 bg-gray-200 rounded mb-6"></div>
+                              <div className="space-y-3">
+                                <div className="w-full h-3 bg-gray-100 rounded"></div>
+                                <div className="w-5/6 h-3 bg-gray-100 rounded"></div>
+                                <div className="w-4/6 h-3 bg-gray-100 rounded"></div>
+                              </div>
+                              <div className="mt-8 flex gap-4">
+                                 <div className="w-12 h-12 bg-blue-50 rounded-xl"></div>
+                                 <div className="w-12 h-12 bg-green-50 rounded-xl"></div>
+                              </div>
+                           </div>
+                         </>
+                       )}
                     </div>
                   </div>
                 </div>

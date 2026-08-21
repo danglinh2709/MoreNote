@@ -30,7 +30,8 @@ export const featureContent: Record<string, FeatureData> = {
   "ghi-chu": {
     title: "Ghi chú",
     heroHeadline: "Ghi lại mọi ý tưởng, mọi lúc mọi nơi",
-    heroDescription: "Nắm bắt luồng suy nghĩ của bạn với trình soạn thảo mạnh mẽ. Không còn giới hạn, chỉ còn sự sáng tạo và tập trung tuyệt đối.",
+    heroDescription: "Nắm bắt luồng suy nghĩ của bạn với trình soạn thảo văn bản siêu việt. MoreNote xóa bỏ mọi rào cản kỹ thuật, mang lại cho bạn không gian viết lách thuần khiết nhất. Bạn chỉ việc sáng tạo, chúng tôi lo phần còn lại. Mọi thao tác gõ phím đều được đồng bộ hóa lập tức trên các nền tảng.",
+    heroImageUrl: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-pen-nib",
     colorClass: "bg-blue-50 text-blue-600",
     benefits: [
@@ -41,15 +42,17 @@ export const featureContent: Record<string, FeatureData> = {
     detailedSections: [
       {
         title: "Trải nghiệm viết không rào cản",
-        description: "Giao diện tối giản loại bỏ mọi sự phân tâm. Tính năng tự động lưu (auto-save) chạy ngầm đảm bảo bạn không bao giờ mất đi dù chỉ một dấu phẩy. Hỗ trợ đầy đủ phím tắt để bạn không cần rời tay khỏi bàn phím.",
+        description: "Giao diện tối giản loại bỏ mọi sự phân tâm, đưa bạn vào trạng thái 'Flow' tập trung sâu. Tính năng tự động lưu (auto-save) chạy ngầm đảm bảo bạn không bao giờ mất đi dù chỉ một dấu phẩy. Hỗ trợ đầy đủ hệ thống phím tắt đa dạng để bạn không cần rời tay khỏi bàn phím khi soạn thảo.",
         imagePosition: "right",
-        iconClass: "fa-solid fa-keyboard"
+        iconClass: "fa-solid fa-keyboard",
+        imageUrl: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800"
       },
       {
         title: "Định dạng nâng cao với Slash Menu",
-        description: "Gõ '/' để mở menu quyền năng. Chèn heading, checkbox, code block, video YouTube, hoặc bảng tính chỉ trong 1 giây mà không cần dùng chuột. Mọi thứ được thiết kế để theo kịp tốc độ suy nghĩ của bạn.",
+        description: "Chỉ cần gõ '/' để mở ra một menu quyền năng. Bạn có thể chèn heading, checkbox, code block đa ngôn ngữ, nhúng video YouTube, hình ảnh, hoặc thiết lập bảng tính chỉ trong 1 giây mà không cần dùng đến chuột. Mọi thứ được thiết kế tinh giản để theo kịp tốc độ suy nghĩ của bạn.",
         imagePosition: "left",
-        iconClass: "fa-solid fa-bolt-lightning"
+        iconClass: "fa-solid fa-bolt-lightning",
+        imageUrl: "https://images.unsplash.com/photo-1555421689-491a97ff2040?auto=format&fit=crop&q=80&w=800"
       }
     ],
     testimonial: {
@@ -65,26 +68,29 @@ export const featureContent: Record<string, FeatureData> = {
   "tu-to-chuc": {
     title: "Tự tổ chức",
     heroHeadline: "Xây dựng không gian làm việc của riêng bạn",
-    heroDescription: "Tạm biệt mớ bòng bong. Sắp xếp mọi thứ từ tài liệu, danh sách công việc đến dự án lớn trong một cấu trúc cây thư mục rõ ràng.",
+    heroDescription: "Tạm biệt mớ bòng bong tài liệu không lối thoát. Khung làm việc linh hoạt của MoreNote cho phép bạn tùy ý cấu trúc lại mọi thứ từ một ghi chú đơn giản đến toàn bộ tài liệu của cả một tập đoàn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1507925922849-cbe9c00b73c9?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-sitemap",
     colorClass: "bg-purple-50 text-purple-600",
     benefits: [
       { iconClass: "fa-solid fa-folder-tree", title: "Thư mục lồng nhau", description: "Tổ chức không giới hạn số tầng thư mục, linh hoạt theo luồng công việc." },
       { iconClass: "fa-solid fa-tags", title: "Hệ thống Tag thông minh", description: "Gắn thẻ màu sắc để phân loại và truy xuất thông tin chéo dễ dàng." },
-      { iconClass: "fa-solid fa-link", title: "Backlinks", description: "Kết nối các ghi chú liên quan với nhau để tạo ra một mạng lưới kiến thức (Zettelkasten)." }
+      { iconClass: "fa-solid fa-link", title: "Backlinks", description: "Kết nối các ghi chú liên quan với nhau để tạo ra mạng lưới kiến thức." }
     ],
     detailedSections: [
       {
-        title: "Cấu trúc không giới hạn",
-        description: "Bất kể bạn đang quản lý 10 hay 10,000 ghi chú, hệ thống cây thư mục dạng lồng nhau (Nested folders) giúp bạn dễ dàng nhóm và thu gọn các chủ đề. Kéo và thả để sắp xếp lại mọi thứ trong tích tắc.",
+        title: "Cấu trúc linh hoạt không giới hạn",
+        description: "Bất kể bạn đang quản lý 10 hay 10,000 tài liệu, hệ thống cây thư mục (Nested folders) giúp bạn phân tầng kiến thức chuẩn xác. Bạn có thể kéo và thả để di chuyển hàng ngàn trang tài liệu vào các không gian làm việc mới chỉ trong chớp mắt mà không lo đứt gãy liên kết.",
         imagePosition: "left",
-        iconClass: "fa-solid fa-layer-group"
+        iconClass: "fa-solid fa-layer-group",
+        imageUrl: "https://images.unsplash.com/photo-1544256718-3bcf237f3974?auto=format&fit=crop&q=80&w=800"
       },
       {
-        title: "Khám phá mối liên hệ tiềm ẩn",
-        description: "Tính năng Backlinks và Mạng lưới kiến thức (Knowledge Graph) giúp bạn nhìn thấy sự liên kết giữa các ý tưởng mà bạn không hề nhận ra. Càng ghi chú nhiều, bộ não thứ hai của bạn càng trở nên thông minh.",
+        title: "Bộ não thứ hai (Second Brain)",
+        description: "Đừng cố nhớ mọi thứ. Tính năng Mạng lưới tri thức (Knowledge Graph) liên kết chéo (Backlinks) tự động hiển thị mối quan hệ giữa các tài liệu rời rạc. Càng nạp nhiều dữ liệu, mạng lưới của bạn càng trở nên thông minh, tạo ra những ý tưởng đột phá từ sự liên kết bất ngờ.",
         imagePosition: "right",
-        iconClass: "fa-solid fa-diagram-project"
+        iconClass: "fa-solid fa-diagram-project",
+        imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
       }
     ],
     testimonial: {
@@ -119,27 +125,30 @@ export const featureContent: Record<string, FeatureData> = {
   },
   "tinh-nang-ai": {
     title: "Tính năng AI",
-    heroHeadline: "Viết mượt mà hơn với Trợ lý AI",
-    heroDescription: "Biến ý tưởng thô thành câu chữ hoàn chỉnh. AI của chúng tôi sẽ giúp bạn viết, tóm tắt và lên ý tưởng (brainstorm) chỉ trong vài giây.",
+    heroHeadline: "Viết mượt mà hơn với Trợ lý AI thế hệ mới",
+    heroDescription: "Bạn đang gặp bế tắc trong việc viết lách? AI của MoreNote không chỉ hiểu ý bạn, mà còn biến ý tưởng thô thành câu chữ chau chuốt, chuyên nghiệp. Viết nhanh hơn x10 lần mà vẫn giữ nguyên phong cách cá nhân của bạn.",
+    heroImageUrl: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-wand-magic-sparkles",
     colorClass: "bg-fuchsia-50 text-fuchsia-600",
     benefits: [
       { iconClass: "fa-solid fa-pen-to-square", title: "Tự động viết tiếp", description: "Bí ý tưởng? Trợ lý AI sẽ gợi ý và viết tiếp đoạn văn bạn đang bỏ dở." },
-      { iconClass: "fa-solid fa-compress", title: "Tóm tắt thông minh", description: "Đọc các tài liệu dài hàng chục trang và trích xuất ý chính chỉ trong 1 click." },
+      { iconClass: "fa-solid fa-compress", title: "Tóm tắt thông minh", description: "Đọc tài liệu dài hàng chục trang và trích xuất ý chính chỉ trong 1 click." },
       { iconClass: "fa-solid fa-language", title: "Dịch thuật tức thì", description: "Dịch tài liệu sang hơn 50 ngôn ngữ mà không làm mất định dạng." }
     ],
     detailedSections: [
       {
-        title: "Brainstorming vô tận",
-        description: "Khi đối mặt với trang giấy trắng, hãy để AI tạo dàn ý, đề xuất tiêu đề, hoặc lập danh sách ưu nhược điểm cho bất kỳ chủ đề nào bạn đưa ra. Khai phá sức sáng tạo mạnh mẽ với công cụ Prompts có sẵn.",
+        title: "Phá vỡ giới hạn sáng tạo (Brainstorming)",
+        description: "Khi đối mặt với một trang giấy trắng trống rỗng, hãy để AI tạo dàn ý chi tiết, đề xuất 10 tiêu đề bài viết hấp dẫn, hoặc lập bảng phân tích SWOT cho ý tưởng khởi nghiệp của bạn. Hàng trăm bộ công cụ Prompt (Câu lệnh) có sẵn giúp bạn khai thác triệt để sức mạnh của AI.",
         imagePosition: "right",
-        iconClass: "fa-solid fa-brain"
+        iconClass: "fa-solid fa-brain",
+        imageUrl: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800"
       },
       {
-        title: "Sửa lỗi và trau chuốt câu từ",
-        description: "Không chỉ phát hiện lỗi chính tả và ngữ pháp, AI còn giúp bạn viết lại câu theo nhiều tông giọng khác nhau: chuyên nghiệp để gửi email cho đối tác, hay thân thiện, tự nhiên để đăng lên mạng xã hội.",
+        title: "Trau chuốt câu từ chuẩn mực",
+        description: "Bôi đen một đoạn văn và yêu cầu AI làm lại nó. Không chỉ bắt lỗi chính tả ngữ pháp, AI còn giúp bạn viết lại theo các tông giọng khác nhau: biến một đoạn nháp cộc lốc thành email lịch sự gửi khách hàng, hay một status hài hước để đăng tải lên Facebook.",
         imagePosition: "left",
-        iconClass: "fa-solid fa-highlighter"
+        iconClass: "fa-solid fa-highlighter",
+        imageUrl: "https://images.unsplash.com/photo-1587614313085-5da51cebd8ac?auto=format&fit=crop&q=80&w=800"
       }
     ],
     faq: [
@@ -149,14 +158,40 @@ export const featureContent: Record<string, FeatureData> = {
   },
   "su-hop-tac": {
     title: "Sự hợp tác",
-    heroHeadline: "Hợp tác theo thời gian thực (Real-time)",
-    heroDescription: "Chỉnh sửa cùng nhau trên cùng một trang tài liệu, thấy rõ con trỏ chuột của đồng nghiệp. Làm việc từ xa chưa bao giờ dễ dàng thế.",
+    heroHeadline: "Làm việc cùng nhau, không giới hạn khoảng cách",
+    heroDescription: "Biến các tài liệu tĩnh thành không gian làm việc sống động. MoreNote cho phép hàng chục người cùng lúc chỉnh sửa, thảo luận và ra quyết định trên cùng một trang tài liệu theo thời gian thực (real-time).",
+    heroImageUrl: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-solid fa-handshake",
     colorClass: "bg-indigo-50 text-indigo-600",
     benefits: [
-      { iconClass: "fa-solid fa-user-group", title: "Đồng chỉnh sửa (Co-edit)", description: "Cùng lúc nhiều người truy cập và chỉnh sửa ghi chú không lo xung đột." },
-      { iconClass: "fa-solid fa-clock-rotate-left", title: "Lịch sử phiên bản", description: "Xem lại ai đã thay đổi gì, vào lúc nào và khôi phục lại bất kỳ lúc nào." },
-      { iconClass: "fa-solid fa-share-nodes", title: "Chia sẻ liên kết", description: "Xuất bản ghi chú thành một trang web công khai chỉ bằng một cú click." }
+      { iconClass: "fa-solid fa-user-group", title: "Đồng chỉnh sửa (Co-edit)", description: "Nhiều người truy cập và chỉnh sửa ghi chú không lo xung đột dữ liệu." },
+      { iconClass: "fa-solid fa-clock-rotate-left", title: "Lịch sử phiên bản", description: "Xem lại ai đã thay đổi gì, vào lúc nào và khôi phục lại dễ dàng." },
+      { iconClass: "fa-solid fa-share-nodes", title: "Chia sẻ liên kết", description: "Xuất bản ghi chú thành một trang web công khai chỉ bằng một click." }
+    ],
+    detailedSections: [
+      {
+        title: "Tương tác mượt mà như đang ngồi cạnh nhau",
+        description: "Theo dõi con trỏ chuột của đồng nghiệp di chuyển trên màn hình theo thời gian thực. Tính năng tự động khóa khối văn bản (block-locking) đảm bảo bạn không bao giờ vô tình ghi đè lên nội dung của người khác, ngay cả khi có 50 người cùng chỉnh sửa một bảng tính.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-people-arrows",
+        imageUrl: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=800"
+      },
+      {
+        title: "Thảo luận tập trung, không trôi tin nhắn",
+        description: "Quên đi việc copy-paste nội dung qua Zalo hay Slack để bàn luận. Bạn có thể bôi đen một câu văn bất kỳ, @mention đồng nghiệp và để lại bình luận (Comment) ngay tại chỗ. Mọi luồng thảo luận được gắn chặt với bối cảnh, giúp đưa ra quyết định nhanh chóng.",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-comments",
+        imageUrl: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800"
+      }
+    ],
+    testimonial: {
+      quote: "Tính năng cộng tác thời gian thực của MoreNote đã xóa bỏ hoàn toàn rào cản địa lý cho đội ngũ 30 người của chúng tôi trải dài từ Bắc chí Nam.",
+      author: "Hoàng Minh",
+      role: "Project Manager"
+    },
+    faq: [
+      { question: "Người được chia sẻ tài liệu có cần phải có tài khoản MoreNote không?", answer: "Không. Bạn có thể gửi một đường link 'Public View', bất kỳ ai có link đều có thể đọc tài liệu mà không cần đăng nhập." },
+      { question: "Làm sao để biết ai đã sửa đoạn văn bản nào?", answer: "MoreNote tự động lưu lại lịch sử thay đổi (Version History) từng phút. Bạn có thể xem chi tiết từng người dùng, màu sắc hiển thị khác nhau cho những phần họ đã thêm hoặc xóa." }
     ]
   },
   "web-clipper": {
@@ -221,14 +256,31 @@ export const featureContent: Record<string, FeatureData> = {
   },
   "lich": {
     title: "Lịch",
-    heroHeadline: "Quản lý thời gian trên cùng một ứng dụng",
-    heroDescription: "Liên kết ghi chú với thời gian thực. Lên kế hoạch sự kiện, cuộc họp và nhật ký hành trình ngay trong MoreNote.",
+    heroHeadline: "Quản lý thời gian và tài liệu trên cùng một màn hình",
+    heroDescription: "Sự kết hợp hoàn hảo giữa Calendar và Note-taking. Liên kết trực tiếp ghi chú chuẩn bị họp với sự kiện thời gian thực, giúp bạn luôn chủ động trong mọi lịch trình.",
+    heroImageUrl: "https://images.unsplash.com/photo-1506784926709-22f1ec395907?auto=format&fit=crop&q=80&w=1200",
     iconClass: "fa-regular fa-calendar",
     colorClass: "bg-red-50 text-red-600",
     benefits: [
       { iconClass: "fa-solid fa-calendar-day", title: "Chế độ xem linh hoạt", description: "Xem lịch theo Ngày, Tuần, Tháng hoặc danh sách sự kiện (Timeline)." },
-      { iconClass: "fa-solid fa-link", title: "Đính kèm ghi chú", description: "Mỗi sự kiện trên lịch có thể liên kết trực tiếp tới một tài liệu chuẩn bị họp." },
-      { iconClass: "fa-solid fa-rotate", title: "Đồng bộ Google Calendar", description: "Kéo dữ liệu từ Google hoặc Outlook Calendar về một màn hình duy nhất." }
+      { iconClass: "fa-solid fa-link", title: "Đính kèm ghi chú", description: "Liên kết trực tiếp sự kiện với tài liệu họp mặt hoặc kịch bản thuyết trình." },
+      { iconClass: "fa-solid fa-rotate", title: "Đồng bộ đa chiều", description: "Kéo dữ liệu từ Google hoặc Outlook Calendar về một giao diện duy nhất." }
+    ],
+    detailedSections: [
+      {
+        title: "Tạm biệt nỗi lo quên tài liệu trước giờ G",
+        description: "Bạn có một cuộc họp quan trọng lúc 3 giờ chiều? Thông thường bạn phải mở Lịch để xem giờ, rồi vào Email/Drive để tìm lại file báo cáo. Giờ đây, chỉ cần click vào sự kiện trên Lịch MoreNote, toàn bộ ghi chú (Meeting minutes, báo cáo PDF, danh sách công việc) đều hiện ra trong một trang duy nhất.",
+        imagePosition: "right",
+        iconClass: "fa-solid fa-file-invoice",
+        imageUrl: "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?auto=format&fit=crop&q=80&w=800"
+      },
+      {
+        title: "Daily Journal - Nhật ký hàng ngày",
+        description: "Biến cuốn lịch khô khan thành nhật ký cá nhân đầy cảm hứng. Chế độ Daily Note sẽ tự động tạo một trang trắng mỗi ngày mới, gắn sẵn ngày tháng. Rất hoàn hảo để bạn thực hành Morning Pages, ghi chép nhanh suy nghĩ, hay theo dõi thói quen (Habit Tracker).",
+        imagePosition: "left",
+        iconClass: "fa-solid fa-book-journal-whills",
+        imageUrl: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800"
+      }
     ]
   },
   "phien-am-ai": {
