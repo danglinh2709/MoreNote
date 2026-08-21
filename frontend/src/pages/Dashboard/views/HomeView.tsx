@@ -122,8 +122,8 @@ const HomeView: React.FC = () => {
   );
 
   return (
-    <div className="flex-1 overflow-y-auto bg-[#fafafa]">
-      <div className="max-w-6xl mx-auto px-8 py-8 space-y-8">
+    <div className="flex-1 overflow-y-auto bg-white">
+      <div className="max-w-5xl mx-auto px-10 py-12 space-y-10">
         <header className="flex items-start justify-between gap-4">
           <div>
             <h1 className="text-3xl font-black text-gray-900 tracking-tight">Home</h1>
@@ -132,7 +132,7 @@ const HomeView: React.FC = () => {
           <button
             type="button"
             onClick={() => setCustomizeHint((v) => !v)}
-            className="p-2 rounded-lg border border-gray-200 bg-white hover:bg-gray-50 text-gray-600"
+            className="p-2 rounded-md hover:bg-gray-100 text-gray-400 hover:text-gray-600 transition-colors"
             title="Customize Home"
           >
             <Pencil size={18} />
@@ -148,7 +148,7 @@ const HomeView: React.FC = () => {
         {banners.map((b) => (
           <div
             key={b.id}
-            className={`relative flex items-start gap-3 rounded-xl border px-4 py-3 pr-10 ${
+            className={`relative flex items-start gap-3 rounded-lg border px-4 py-3 pr-10 ${
               bannerToneClass[b.tone as keyof typeof bannerToneClass] ?? bannerToneClass.info
             }`}
           >
@@ -175,7 +175,7 @@ const HomeView: React.FC = () => {
             {inspirations.map((i) => (
               <div
                 key={i.id}
-                className="relative bg-white rounded-2xl border border-gray-100 shadow-sm p-5 flex flex-col gap-2"
+                className="relative bg-white rounded-xl border border-gray-100 p-5 flex flex-col gap-2 hover:bg-gray-50 transition-colors"
               >
                 <button
                   type="button"
@@ -191,7 +191,7 @@ const HomeView: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => void createFromInspiration(i)}
-                  className="text-sm font-bold text-sky-600 hover:underline text-left w-fit"
+                  className="text-sm font-medium text-gray-500 hover:text-gray-900 hover:underline text-left w-fit mt-2"
                 >
                   Create note
                 </button>
@@ -209,7 +209,7 @@ const HomeView: React.FC = () => {
                   key={n.id}
                   type="button"
                   onClick={() => openNote(n)}
-                  className="min-w-[160px] text-left bg-white border border-gray-100 rounded-2xl p-4 hover:shadow-md transition-shadow"
+                  className="min-w-[160px] text-left bg-white border border-gray-100 rounded-xl p-5 hover:bg-gray-50 transition-colors"
                 >
                   <p className="text-xs text-gray-400 truncate">{n.notebookName ?? "Notebook"}</p>
                   <p className="font-bold text-gray-900 truncate mt-1">{n.title || "Untitled"}</p>
@@ -219,10 +219,10 @@ const HomeView: React.FC = () => {
               <button
                 type="button"
                 onClick={() => void createNote()}
-                className="min-w-[160px] flex flex-col items-center justify-center border-2 border-dashed border-gray-200 rounded-2xl text-gray-500 hover:border-[#00a82d] hover:text-[#00a82d]"
+                className="min-w-[160px] flex flex-col items-center justify-center border border-dashed border-gray-200 rounded-xl text-gray-400 hover:border-gray-400 hover:text-gray-600 transition-colors"
               >
-                <span className="w-12 h-12 rounded-full bg-[#00a82d]/10 text-[#00a82d] flex items-center justify-center mb-2">
-                  <FileText size={22} />
+                <span className="w-10 h-10 rounded-full bg-gray-50 text-gray-400 flex items-center justify-center mb-2">
+                  <FileText size={20} />
                 </span>
                 <span className="text-sm font-bold">Create new note</span>
               </button>
@@ -231,12 +231,12 @@ const HomeView: React.FC = () => {
 
           <section>
             <h2 className="text-lg font-bold text-gray-900 mb-4">Scratch pad</h2>
-            <div className="rounded-2xl bg-[#fff9c4] border border-amber-100 shadow-inner p-4 min-h-[220px]">
+            <div className="rounded-xl bg-gray-50 border border-gray-100 p-5 min-h-[220px]">
               <textarea
                 value={scratchText}
                 onChange={(e) => setScratchText(e.target.value)}
                 placeholder="Start writing…"
-                className="w-full h-48 bg-transparent resize-none outline-none text-sm text-gray-800 placeholder:text-amber-900/40"
+                className="w-full h-48 bg-transparent resize-none outline-none text-sm text-gray-700 placeholder:text-gray-400"
               />
             </div>
           </section>
