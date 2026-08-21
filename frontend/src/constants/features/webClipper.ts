@@ -30,6 +30,17 @@ export const webClipper: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1555099962-4199c345e5dd?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  integrations: [
+    { name: 'Chrome', iconClass: 'fa-brands fa-chrome' },
+    { name: 'Edge', iconClass: 'fa-brands fa-edge' },
+    { name: 'Firefox', iconClass: 'fa-brands fa-firefox' },
+    { name: 'Safari', iconClass: 'fa-brands fa-safari' }
+  ],
+  howItWorks: [
+    { step: '01', title: 'Cài đặt Extension', description: 'Thêm MoreNote Clipper vào trình duyệt yêu thích của bạn.', iconClass: 'fa-solid fa-puzzle-piece' },
+    { step: '02', title: 'Khám phá Web', description: 'Đọc một bài báo hay hoặc tìm thấy một công thức nấu ăn tuyệt vời.', iconClass: 'fa-solid fa-globe' },
+    { step: '03', title: 'Click để lưu', description: 'Lưu lại toàn bộ bài báo thành định dạng đọc được ngay trong MoreNote.', iconClass: 'fa-solid fa-bookmark' }
+  ],
   testimonial: {
     quote: "Nhờ Web Clipper, tôi đã xây dựng được một thư viện kiến thức đồ sộ cho riêng mình. Tôi đặc biệt thích tính năng tự động lọc quảng cáo, đọc lại các bài báo lưu trong MoreNote sạch sẽ và tập trung hơn rất nhiều.",
     author: "Thu Hà",

@@ -30,6 +30,12 @@ export const chinhSuaPdf: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: 'Ký tên điện tử E-Sign', description: 'Lưu trữ chữ ký và đóng dấu tài liệu pháp lý cực nhanh.', iconClass: 'fa-solid fa-signature', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1618044733300-9472054094ee?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Highlight văn bản', description: 'Làm nổi bật ý quan trọng.', iconClass: 'fa-solid fa-highlighter', colSpan: 1 },
+    { title: 'Sticky Notes', description: 'Dán ghi chú vàng lên PDF.', iconClass: 'fa-solid fa-note-sticky', colSpan: 1 },
+    { title: 'Gộp và Tách trang', description: 'Kéo thả để tổ chức lại một file tài liệu PDF dày hàng trăm trang.', iconClass: 'fa-solid fa-object-group', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Tôi học ngành Luật nên phải đọc án lệ file PDF hằng ngày. Tính năng bôi highlight và Deep Linking của MoreNote giúp tôi tra cứu lại các điều luật một cách thần tốc mà không cần lật lại hàng trăm trang giấy.",
     author: "Bùi Văn Hiếu",

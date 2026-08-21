@@ -30,6 +30,17 @@ export const vietLaiAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  howItWorks: [
+    { step: '01', title: 'Chọn văn bản', description: 'Bôi đen đoạn email thô sơ hoặc bản nháp bạn vừa viết.', iconClass: 'fa-solid fa-highlighter' },
+    { step: '02', title: 'Chọn phong cách', description: 'Nhấp vào nút AI và yêu cầu \'Viết lại chuyên nghiệp hơn\'.', iconClass: 'fa-solid fa-wand-magic-sparkles' },
+    { step: '03', title: 'Thay thế', description: 'AI đưa ra 3 phương án để bạn chọn và tự động thay thế văn bản gốc.', iconClass: 'fa-solid fa-check' }
+  ],
+  useCases: [
+    { title: 'Dân công sở', description: 'Viết email xin lỗi sếp hoặc báo cáo khách hàng một cách tinh tế.', iconClass: 'fa-solid fa-envelope' },
+    { title: 'Người làm SEO', description: 'Viết lại các bài đăng blog cũ để tránh trùng lặp nội dung.', iconClass: 'fa-solid fa-search' },
+    { title: 'Copywriter', description: 'Tạo ra hàng chục biến thể quảng cáo Facebook khác nhau.', iconClass: 'fa-solid fa-pen-nib' },
+    { title: 'Học sinh/Sinh viên', description: 'Diễn đạt lại các khái niệm phức tạp trong luận văn cho dễ hiểu.', iconClass: 'fa-solid fa-graduation-cap' }
+  ],
   testimonial: {
     quote: "Tôi không giỏi văn, thường bị khách hàng phàn nàn vì nhắn tin quá cộc lốc. Tính năng Viết lại AI đã biến tôi thành một nhân viên chăm sóc khách hàng khéo léo, tinh tế. Doanh số cá nhân của tôi tăng rõ rệt.",
     author: "Bích Phương",

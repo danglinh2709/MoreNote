@@ -30,6 +30,17 @@ export const textToSpeech: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: '100+', label: 'Giọng đọc AI tự nhiên' },
+    { value: '40', label: 'Ngôn ngữ được hỗ trợ' },
+    { value: '0', label: 'Giọng robot khô khan' },
+    { value: '1-Click', label: 'Tải file mp3' }
+  ],
+  howItWorks: [
+    { step: '01', title: 'Chọn đoạn chữ', description: 'Bôi đen một đoạn văn bản hoặc chọn đọc cả bài dài.', iconClass: 'fa-solid fa-file-lines' },
+    { step: '02', title: 'Chọn giọng đọc', description: 'Chọn Nam/Nữ, giọng Miền Bắc, Miền Nam, hoặc Tiếng Anh bản xứ.', iconClass: 'fa-solid fa-headphones' },
+    { step: '03', title: 'Nghe Audio', description: 'Vừa nhâm nhi cà phê vừa nghe AI đọc lại tài liệu giống như nghe Podcast.', iconClass: 'fa-solid fa-circle-play' }
+  ],
   testimonial: {
     quote: "Mắt tôi rất kém, không thể nhìn màn hình máy tính quá 2 tiếng. Tính năng đọc văn bản của MoreNote thực sự là vị cứu tinh. Giọng đọc Tiếng Việt miền Nam của nó hay và truyền cảm không khác gì biên tập viên radio.",
     author: "Cô Ngọc",

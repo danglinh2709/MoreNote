@@ -37,6 +37,12 @@ export const ghiChu: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: 'Trải nghiệm viết tinh gọn', description: 'Bố cục ẩn đi mọi công cụ thừa, giúp bạn tập trung 100% vào dòng suy nghĩ.', iconClass: 'fa-solid fa-pen-fancy', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Markdown tích hợp', description: 'Gõ phím siêu tốc không cần dùng chuột.', iconClass: 'fa-brands fa-markdown', colSpan: 1 },
+    { title: 'Gắn thẻ Tags', description: 'Tổ chức không giới hạn.', iconClass: 'fa-solid fa-tags', colSpan: 1 },
+    { title: 'Mẫu Template', description: 'Hàng trăm mẫu có sẵn cho mọi nhu cầu.', iconClass: 'fa-solid fa-layer-group', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Từ khi chuyển sang dùng tính năng Ghi chú của MoreNote, năng suất của tôi đã tăng gấp đôi. Nó siêu nhanh, không bao giờ bị lỗi và giao diện vô cùng tinh tế, giống như một tờ giấy trắng thông minh vậy.",
     author: "Nguyễn Hải Đăng",

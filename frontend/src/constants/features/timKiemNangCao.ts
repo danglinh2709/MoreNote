@@ -30,6 +30,17 @@ export const timKiemNangCao: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: '< 50ms', label: 'Thời gian tìm kiếm' },
+    { value: 'Full-text', label: 'Quét toàn bộ nội dung' },
+    { value: 'OCR', label: 'Tìm chữ trong hình ảnh' },
+    { value: 'AI', label: 'Tìm theo ngữ nghĩa hiểu ý' }
+  ],
+  howItWorks: [
+    { step: '01', title: 'Mở thanh Spotlight', description: 'Bấm Ctrl + K (hoặc Cmd + K) ở bất cứ đâu để gọi thanh tìm kiếm.', iconClass: 'fa-solid fa-magnifying-glass' },
+    { step: '02', title: 'Nhập từ khóa hoặc câu hỏi', description: 'Ví dụ: \'Tài liệu họp dự án Alpha\' hoặc \'Ai phụ trách marketing?\'', iconClass: 'fa-solid fa-keyboard' },
+    { step: '03', title: 'Kết quả tức thì', description: 'Hệ thống trỏ đúng dòng chữ hoặc tự động tổng hợp câu trả lời cho bạn.', iconClass: 'fa-solid fa-bolt' }
+  ],
   testimonial: {
     quote: "Tính năng nhận diện chữ trong ảnh (OCR) khi tìm kiếm thật sự cứu rỗi tôi. Tôi chỉ cần chụp ảnh bảng trắng trong phòng họp, sau đó về nhà gõ một từ khóa trên đó là MoreNote tìm ra ngay bức ảnh.",
     author: "Hoàng Long",

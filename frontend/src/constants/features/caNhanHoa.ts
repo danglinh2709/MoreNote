@@ -30,6 +30,12 @@ export const caNhanHoa: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: 'Hàng trăm giao diện', description: 'Dark Mode, Light Mode, hay Cyberpunk neon. Chọn chủ đề hợp gu nhất.', iconClass: 'fa-solid fa-palette', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Màu thẻ Tag', description: 'Cá nhân hóa mọi màu sắc.', iconClass: 'fa-solid fa-tags', colSpan: 1 },
+    { title: 'Ảnh Bìa', description: 'Trang trí trang với Unsplash.', iconClass: 'fa-solid fa-image', colSpan: 1 },
+    { title: 'Tên miền riêng', description: 'Publish ghi chú của bạn thành một trang web có đuôi yourname.com', iconClass: 'fa-solid fa-globe', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1555421689-491a97ff2040?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Tôi yêu khả năng chèn một cái ảnh bìa động (GIF) bầu trời sao vào đầu trang nhật ký của mình. Nó làm cho cuốn nhật ký số mang đậm dấu ấn cá nhân hơn bao giờ hết.",
     author: "Mỹ Hạnh",

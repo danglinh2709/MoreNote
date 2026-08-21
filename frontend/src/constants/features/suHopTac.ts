@@ -37,6 +37,17 @@ export const suHopTac: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  integrations: [
+    { name: 'Slack', iconClass: 'fa-brands fa-slack' },
+    { name: 'Figma', iconClass: 'fa-brands fa-figma' },
+    { name: 'Trello', iconClass: 'fa-brands fa-trello' },
+    { name: 'Google Drive', iconClass: 'fa-brands fa-google-drive' }
+  ],
+  howItWorks: [
+    { step: '01', title: 'Tạo Workspace', description: 'Mời các thành viên trong đội vào không gian làm việc chung.', iconClass: 'fa-solid fa-plus' },
+    { step: '02', title: 'Cùng nhau chỉnh sửa', description: 'Thấy con trỏ chuột của đồng nghiệp di chuyển trực tiếp trên trang.', iconClass: 'fa-solid fa-mouse-pointer' },
+    { step: '03', title: 'Để lại bình luận', description: 'Gắn thẻ @name để yêu cầu phản hồi từ một người cụ thể.', iconClass: 'fa-solid fa-comment-dots' }
+  ],
   testimonial: {
     quote: "Tính năng cộng tác thời gian thực của MoreNote đã xóa bỏ hoàn toàn rào cản địa lý cho đội ngũ 30 người của chúng tôi trải dài từ Bắc chí Nam. Tốc độ đồng bộ nhanh đến kinh ngạc.",
     author: "Hoàng Minh",

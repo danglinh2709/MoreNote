@@ -30,6 +30,17 @@ export const nguoiGhiChepAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  howItWorks: [
+    { step: '01', title: 'Bot tự động tham gia', description: 'MoreNote Bot xin vào phòng họp Zoom đúng theo lịch Google Calendar.', iconClass: 'fa-solid fa-robot' },
+    { step: '02', title: 'Ghi âm & Lắng nghe', description: 'Nhận diện giọng nói của từng người phát biểu khác nhau.', iconClass: 'fa-solid fa-ear-listen' },
+    { step: '03', title: 'Xuất Meeting Minutes', description: 'Gửi bản tóm tắt và danh sách công việc ngay khi cuộc họp kết thúc.', iconClass: 'fa-solid fa-envelope-open-text' }
+  ],
+  useCases: [
+    { title: 'Team Sale', description: 'Ghi lại yêu cầu khách hàng, trích xuất CRM tự động.', iconClass: 'fa-solid fa-handshake' },
+    { title: 'Team Product', description: 'Phỏng vấn người dùng, ghi chép insight chi tiết.', iconClass: 'fa-solid fa-lightbulb' },
+    { title: 'Nhân sự (HR)', description: 'Lưu trữ nội dung các buổi phỏng vấn ứng viên.', iconClass: 'fa-solid fa-users' },
+    { title: 'CEO / Quản lý', description: 'Tiết kiệm thời gian tự ghi chép trong các cuộc họp kéo dài.', iconClass: 'fa-solid fa-briefcase' }
+  ],
   testimonial: {
     quote: "Từ ngày có AI ghi chép cuộc họp, thư ký của tôi không còn phải thức đêm để gõ lại băng ghi âm nữa. Các cuộc họp trở nên chất lượng hơn vì mọi người đều tập trung 100% vào việc đưa ra ý tưởng thay vì cắm mặt vào sổ.",
     author: "CEO Lê Hoàng",

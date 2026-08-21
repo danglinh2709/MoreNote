@@ -37,6 +37,22 @@ export const lich: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: '365', label: 'Ngày hiển thị' },
+    { value: '24/7', label: 'Đồng bộ hóa' },
+    { value: '1-Click', label: 'Chuyển sang Google Calendar' },
+    { value: '0', label: 'Cuộc họp bị bỏ lỡ' }
+  ],
+  howItWorks: [
+    { step: '01', title: 'Thêm sự kiện', description: 'Gõ \'Họp lúc 9h sáng mai\', hệ thống tự động nhận diện thời gian.', iconClass: 'fa-solid fa-keyboard' },
+    { step: '02', title: 'Liên kết tài liệu', description: 'Đính kèm ghi chú, tài liệu cần thiết ngay vào lịch họp.', iconClass: 'fa-solid fa-link' },
+    { step: '03', title: 'Nhận thông báo', description: 'Nhận nhắc nhở qua Email và Push notification trước 15 phút.', iconClass: 'fa-solid fa-bell' }
+  ],
+  integrations: [
+    { name: 'Google Calendar', iconClass: 'fa-brands fa-google' },
+    { name: 'Outlook', iconClass: 'fa-brands fa-microsoft' },
+    { name: 'Zoom', iconClass: 'fa-solid fa-video' }
+  ],
   testimonial: {
     quote: "Khả năng đồng bộ 2 chiều với Google Calendar của MoreNote không có độ trễ. Tôi tạo sự kiện trên điện thoại (dùng Google), 1 giây sau nó đã hiện trên máy tính (dùng MoreNote). Rất đáng tin cậy.",
     author: "Phương Trinh",

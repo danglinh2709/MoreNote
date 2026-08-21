@@ -30,6 +30,18 @@ export const nhiemVu: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: 'X2', label: 'Tỷ lệ hoàn thành Task' },
+    { value: '0', label: 'Deadline bị lỡ' },
+    { value: '1 Bảng', label: 'Kiểm soát mọi thứ' },
+    { value: '100%', label: 'Tự động hóa' }
+  ],
+  bentoBoxes: [
+    { title: 'Góc nhìn Kanban', description: 'Kéo thả thẻ nhiệm vụ qua lại giữa các cột To-do, Doing, Done.', iconClass: 'fa-solid fa-bars-staggered', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Chế độ List', description: 'Nhìn dạng danh sách cổ điển.', iconClass: 'fa-solid fa-list-check', colSpan: 1 },
+    { title: 'Góc nhìn Lịch', description: 'Phân bổ thời lượng công việc.', iconClass: 'fa-regular fa-calendar', colSpan: 1 },
+    { title: 'Tự động giao việc', description: 'Cài đặt luật (Rule) tự động @mention thành viên khi Task đến hạn.', iconClass: 'fa-solid fa-bolt', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Trước đây công ty tôi phải dùng Notion để viết tài liệu và Asana để giao việc. Bây giờ MoreNote đã hợp nhất cả hai. Năng suất tăng vọt vì nhân viên không phải chuyển đổi giữa các app nữa.",
     author: "Anh Đức",

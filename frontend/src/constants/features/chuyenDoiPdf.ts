@@ -30,6 +30,17 @@ export const chuyenDoiPdf: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  howItWorks: [
+    { step: '01', title: 'Tải file PDF lên', description: 'Kéo thả file PDF bảng biểu hoặc báo cáo vào ứng dụng.', iconClass: 'fa-solid fa-file-arrow-up' },
+    { step: '02', title: 'Chọn định dạng', description: 'Chọn xuất ra Word, Excel, PowerPoint hoặc Ảnh JPG.', iconClass: 'fa-solid fa-sliders' },
+    { step: '03', title: 'Tải xuống ngay', description: 'Quá trình hoàn tất trong 3 giây và bạn có thể chỉnh sửa file mới.', iconClass: 'fa-solid fa-download' }
+  ],
+  bentoBoxes: [
+    { title: 'Chuyển PDF sang Excel', description: 'Giữ nguyên cấu trúc dòng cột của báo cáo tài chính.', iconClass: 'fa-solid fa-file-excel', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1544396821-4dd40b938ad3?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Sang PowerPoint', description: 'Biến mỗi trang thành 1 slide.', iconClass: 'fa-solid fa-file-powerpoint', colSpan: 1 },
+    { title: 'Sang Word (.docx)', description: 'Chữ không bị lỗi font.', iconClass: 'fa-solid fa-file-word', colSpan: 1 },
+    { title: 'Công nghệ OCR Nhận diện chữ', description: 'Quét các file PDF là hình ảnh và trích xuất thành chữ có thể chỉnh sửa.', iconClass: 'fa-solid fa-eye', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Công việc kế toán đòi hỏi tôi phải copy số liệu từ hóa đơn PDF sang Excel rất nhiều. Tính năng chuyển đổi PDF to Excel của công cụ này độ chính xác 100%, không bị xô lệch ô, tiết kiệm cho tôi 1/3 thời gian làm việc mỗi ngày.",
     author: "Thu Hằng",

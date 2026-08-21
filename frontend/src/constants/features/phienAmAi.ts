@@ -30,6 +30,17 @@ export const phienAmAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1626544827763-d516dce335e2?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  howItWorks: [
+    { step: '01', title: 'Tải file âm thanh', description: 'Hỗ trợ định dạng MP3, WAV, MP4 từ máy tính hoặc điện thoại.', iconClass: 'fa-solid fa-upload' },
+    { step: '02', title: 'AI xử lý', description: 'Hệ thống bóc băng ghi âm và nhận diện người nói (Speaker Diarization).', iconClass: 'fa-solid fa-microchip' },
+    { step: '03', title: 'Xuất văn bản', description: 'Tải xuống file Word hoàn chỉnh kèm mốc thời gian chính xác.', iconClass: 'fa-solid fa-file-word' }
+  ],
+  metrics: [
+    { value: '99%', label: 'Độ chính xác' },
+    { value: '98+', label: 'Ngôn ngữ hỗ trợ' },
+    { value: '10p', label: 'Xử lý file 1 tiếng' },
+    { value: 'Speaker', label: 'Tự nhận diện người nói' }
+  ],
   testimonial: {
     quote: "Là một nhà báo, tôi thường xuyên phải phỏng vấn. MoreNote đã cứu rỗi cuộc đời tôi. Tôi chỉ việc ném file ghi âm vào, đi pha tách cafe, quay lại là có nguyên bài phỏng vấn dài 10 trang đã được gõ sẵn chữ.",
     author: "Nhà báo Minh Quang",

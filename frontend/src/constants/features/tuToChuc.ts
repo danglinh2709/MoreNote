@@ -37,6 +37,17 @@ export const tuToChuc: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  useCases: [
+    { title: 'Sinh viên', description: 'Sắp xếp tài liệu môn học theo thư mục và cây thư mục.', iconClass: 'fa-solid fa-book' },
+    { title: 'Doanh nhân', description: 'Lưu trữ hợp đồng, hóa đơn và phân quyền truy cập.', iconClass: 'fa-solid fa-briefcase' },
+    { title: 'Freelancer', description: 'Tạo Wiki cá nhân để lưu quy trình làm việc chuẩn.', iconClass: 'fa-solid fa-laptop-code' },
+    { title: 'Nhà nghiên cứu', description: 'Xây dựng phương pháp Zettelkasten với mạng lưới backlink.', iconClass: 'fa-solid fa-network-wired' }
+  ],
+  integrations: [
+    { name: 'Google Drive', iconClass: 'fa-brands fa-google-drive' },
+    { name: 'Dropbox', iconClass: 'fa-brands fa-dropbox' },
+    { name: 'OneDrive', iconClass: 'fa-brands fa-windows' }
+  ],
   testimonial: {
     quote: "Hệ thống Backlinks của MoreNote thực sự thay đổi cách tôi nghiên cứu. Tôi không còn phải vất vả nhớ xem mình đã lưu tài liệu ở thư mục nào nữa. Mọi thứ đều liên kết logic với nhau.",
     author: "Trần Mai Anh",

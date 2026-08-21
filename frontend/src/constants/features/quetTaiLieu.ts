@@ -30,6 +30,12 @@ export const quetTaiLieu: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: 'Quét bằng Camera điện thoại', description: 'Biến smartphone thành máy scan chuyên nghiệp.', iconClass: 'fa-solid fa-mobile-screen', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Cắt góc tự động', description: 'AI nhận diện viền giấy.', iconClass: 'fa-solid fa-crop', colSpan: 1 },
+    { title: 'Tự động làm phẳng', description: 'Xóa bóng đổ và nếp nhăn.', iconClass: 'fa-solid fa-wand-magic-sparkles', colSpan: 1 },
+    { title: 'Nhận diện chữ (OCR)', description: 'Trích xuất văn bản từ hình ảnh scan ra file Word ngay lập tức.', iconClass: 'fa-solid fa-file-word', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Công việc sale của tôi yêu cầu gặp gỡ rất nhiều đối tác. Tính năng quét danh thiếp của MoreNote rất thông minh, nó tự động bóc tách số điện thoại và địa chỉ email chính xác đến 100%.",
     author: "Thanh Bình",

@@ -30,6 +30,12 @@ export const bieuDoAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  bentoBoxes: [
+    { title: 'Sinh biểu đồ từ văn bản', description: 'Chỉ cần mô tả bằng text, AI sẽ vẽ ra biểu đồ cột, tròn, đường.', iconClass: 'fa-solid fa-wand-magic-sparkles', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800' },
+    { title: 'Mindmap tự động', description: 'Dàn ý thành Sơ đồ tư duy.', iconClass: 'fa-solid fa-sitemap', colSpan: 1 },
+    { title: 'Màu sắc tự chỉnh', description: 'Thích ứng theo nhận diện Cty.', iconClass: 'fa-solid fa-palette', colSpan: 1 },
+    { title: 'Liên kết với dữ liệu Excel', description: 'Dán số liệu vào Table, biểu đồ sẽ tự động nhún nhảy thay đổi theo thời gian thực.', iconClass: 'fa-solid fa-chart-line', colSpan: 2, imageUrl: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800' }
+  ],
   testimonial: {
     quote: "Việc tạo sơ đồ Flowchart để làm tài liệu kỹ thuật (Document) trước đây ngốn của tôi cả ngày trời. Giờ thì tôi chỉ việc gõ mô tả bằng chữ, AI vẽ sơ đồ ra đẹp và chuẩn xác đến bất ngờ.",
     author: "Đình Trung",

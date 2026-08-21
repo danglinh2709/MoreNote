@@ -37,6 +37,18 @@ export const nangSuat: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: '50+', label: 'Giờ tiết kiệm mỗi tháng' },
+    { value: '100%', label: 'Tập trung công việc' },
+    { value: '3x', label: 'Tốc độ hoàn thành' },
+    { value: '0', label: 'Sự phân tâm' }
+  ],
+  useCases: [
+    { title: 'Freelancer', description: 'Theo dõi nhiều dự án cùng lúc mà không bị trễ deadline.', iconClass: 'fa-solid fa-laptop-house' },
+    { title: 'Nhà sáng tạo nội dung', description: 'Lưu trữ ý tưởng và triển khai thành kịch bản hoàn chỉnh.', iconClass: 'fa-solid fa-video' },
+    { title: 'Quản lý cấp trung', description: 'Giao việc và giám sát tiến độ của nhân sự cấp dưới dễ dàng.', iconClass: 'fa-solid fa-user-tie' },
+    { title: 'Sinh viên Đại học', description: 'Quản lý lịch học, bài tập nhóm và tài liệu nghiên cứu.', iconClass: 'fa-solid fa-graduation-cap' }
+  ],
   testimonial: {
     quote: "Nhờ có Pomodoro Timer tích hợp sẵn trong MoreNote, tôi không còn bị phân tâm bởi mạng xã hội nữa. Tôi có thể làm xong khối lượng công việc của cả ngày chỉ trong 4 tiếng buổi sáng.",
     author: "Lê Minh Tuấn",

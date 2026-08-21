@@ -30,6 +30,18 @@ export const mayDoAi: FeatureData = {
       imageUrl: "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&q=80&w=800"
     }
   ],
+  metrics: [
+    { value: '92%', label: 'Độ chính xác dò AI' },
+    { value: 'GPT-4', label: 'Phát hiện nội dung' },
+    { value: '50', label: 'Quét bài luận cùng lúc' },
+    { value: 'Bôi đỏ', label: 'Đánh dấu từng câu máy viết' }
+  ],
+  useCases: [
+    { title: 'Giáo viên / Học thuật', description: 'Kiểm tra tính trung thực trong bài làm của học sinh.', iconClass: 'fa-solid fa-graduation-cap' },
+    { title: 'Chuyên gia SEO', description: 'Đảm bảo bài viết trên web không bị Google phạt vì chứa nội dung spam AI.', iconClass: 'fa-solid fa-search' },
+    { title: 'Nhà xuất bản', description: 'Thẩm định chất lượng bản thảo từ cộng tác viên gửi về.', iconClass: 'fa-solid fa-book-open' },
+    { title: 'HR Nhân sự', description: 'Lọc bỏ CV xin việc và thư ngỏ (Cover letter) dùng AI viết 100%.', iconClass: 'fa-solid fa-users' }
+  ],
   testimonial: {
     quote: "Công cụ này đã giúp phòng nhân sự của chúng tôi loại bỏ được rất nhiều CV và thư xin việc (Cover Letter) được copy-paste toàn bộ từ ChatGPT, giúp tìm ra những ứng viên thực sự tâm huyết.",
     author: "Chị Thảo",
